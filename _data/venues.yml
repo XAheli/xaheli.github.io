@@ -1,3 +1,15 @@
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+"AAAI'26":
+  url: https://sites.google.com/view/aaai-2026-lmreasoning
+  color: "#c41230"
+
+"ECIR'26":
+  url: https://ecir2026.eu/calls/call-for-ir-for-good-papers
+  color: "#1a5f7a"
+
 "AJP":
   url: https://aapt.scitation.org/journal/ajp
   color: "#00369f"
