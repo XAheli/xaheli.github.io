@@ -1,0 +1,44 @@
+{% assign vs = site.data.visitor_stats %}
+{% if site.visitor_map.enabled and site.visitor_map.id %}
+  <div class="visitor-stats">
+    <p class="visitor-stats__label">Visitors by country</p>
+
+    {% if vs and vs.countries and vs.countries.size > 0 %}
+      <div class="visitor-stats__panel">
+        {% if vs.pageviews and vs.pageviews > 0 %}
+          <p class="visitor-stats__summary">
+            <strong>{{ vs.pageviews }}</strong> pageviews
+            {% if vs.date_range %}
+              <span class="visitor-stats__range">· {{ vs.date_range }}</span>
+            {% endif %}
+          </p>
+        {% endif %}
+        <ul class="visitor-stats__list">
+          {% for row in vs.countries %}
+            <li>
+              <span class="visitor-stats__country">{{ row.name }}</span>
+              <span class="visitor-stats__count">{{ row.visits }}</span>
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% else %}
+      <p class="visitor-stats__empty">Country totals will appear here after the next build with visitor data.</p>
+    {% endif %}
+
+    <a
+      class="visitor-stats__map"
+      href="https://mapmyvisitors.com/"
+      title="Visitor map for xaheli.github.io"
+      target="_blank"
+      rel="noopener"
+    >
+      <img
+        src="https://mapmyvisitors.com/map.png?d={{ site.visitor_map.id }}&cl=ffffff&w=a&co=2b6cb0&cmo=63b3ed&cmn=48bb78&ct=1a202c"
+        alt="Map of visitors to xaheli.github.io"
+        width="280"
+        height="175"
+      >
+    </a>
+  </div>
+{% endif %}
