@@ -40,7 +40,12 @@
       margin-bottom: 1rem;
 
       .preview {
-        display: inline-block;
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin-top: 0.35rem;
+        border: 1px solid var(--global-divider-color);
       }
 
       .abbr {

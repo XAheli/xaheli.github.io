@@ -33,3 +33,31 @@ footer.sticky-bottom {
     text-align: center;
   }
 }
+
+// Mukul / Barron-style: no bar, one quiet grey line after content
+footer.site-footer {
+  border: 0;
+  background: transparent;
+  padding: 2.25rem 0 1.75rem;
+  margin-top: 1.5rem;
+
+  .container {
+    text-align: center;
+  }
+
+  .site-footer__line {
+    margin: 0;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+  }
+
+  a {
+    color: var(--global-text-color-light);
+
+    &:hover {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}
