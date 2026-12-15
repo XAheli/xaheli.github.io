@@ -28,3 +28,17 @@
     </div>
   </footer>
 {% endif %}
+
+{% comment %}Always-on 1x1 hit pixel so country counts update even if the about-page widget is below the fold{% endcomment %}
+{% if site.visitor_flag_counter.enabled and site.visitor_flag_counter.id %}
+  {% assign fc = site.visitor_flag_counter %}
+  {% assign fc_server = fc.server | default: 's05' %}
+  <img
+    src="https://{{ fc_server }}.flagcounter.com/count2/{{ fc.id }}/bg_FFFFFF/txt_FFFFFF/border_FFFFFF/columns_1/maxflags_1/viewers_3/labels_0/pageviews_1/flags_0/"
+    alt=""
+    width="1"
+    height="1"
+    style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;"
+    decoding="async"
+  >
+{% endif %}

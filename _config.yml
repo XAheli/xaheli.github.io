@@ -21,7 +21,10 @@ last_updated: true # set to true if you want to display last updated in the foot
 impressum_path: # set to path to include impressum link in the footer, use the same path as permalink in a page, helps to conform with EU GDPR
 back_to_top: true # set to false to disable the back to top button
 
-# Live visitor country counter (Flag Counter image pixel; updates as people load the page)
+# Live visitor widgets (image pixels; count on every homepage load — do not lazy-load)
+visitor_map:
+  enabled: true
+  id: 0qr0tuYah5z5r5rcFTKpAKDg--qAKkqRowWSv8OVgdg
 visitor_flag_counter:
   enabled: true
   id: wktQ

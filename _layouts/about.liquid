@@ -92,22 +92,45 @@ layout: default
       </div>
     {% endif %}
 
-    {% if site.visitor_flag_counter.enabled and site.visitor_flag_counter.id %}
-      {% assign fc = site.visitor_flag_counter %}
-      {% assign fc_server = fc.server | default: 's05' %}
-      {% assign fc_cols = fc.columns | default: 2 %}
-      {% assign fc_max = fc.maxflags | default: 14 %}
-      <div class="visitor-stats">
-        <p class="visitor-stats__label">Visitors by country</p>
-        <a href="https://info.flagcounter.com/{{ fc.id }}" title="Visitor stats for xaheli.github.io" target="_blank" rel="noopener">
+    <div class="visitor-stats">
+      <p class="visitor-stats__label">Visitors by country</p>
+      {% if site.visitor_map.enabled and site.visitor_map.id %}
+        <a
+          class="visitor-stats__map"
+          href="https://mapmyvisitors.com/web/{{ site.visitor_map.id }}"
+          title="Visitor map for xaheli.github.io"
+          target="_blank"
+          rel="noopener"
+        >
+          <img
+            src="https://mapmyvisitors.com/map.png?d={{ site.visitor_map.id }}&cl=ffffff&w=a&co=2b6cb0&cmo=63b3ed&cmn=48bb78&ct=1a202c"
+            alt="Map of visitors to xaheli.github.io"
+            width="320"
+            height="200"
+          >
+        </a>
+      {% endif %}
+      {% if site.visitor_flag_counter.enabled and site.visitor_flag_counter.id %}
+        {% assign fc = site.visitor_flag_counter %}
+        {% assign fc_server = fc.server | default: 's05' %}
+        {% assign fc_cols = fc.columns | default: 2 %}
+        {% assign fc_max = fc.maxflags | default: 14 %}
+        <a
+          class="visitor-stats__flags"
+          href="https://info.flagcounter.com/{{ fc.id }}"
+          title="Visitor country counts for xaheli.github.io"
+          target="_blank"
+          rel="noopener"
+        >
           <img
             src="https://{{ fc_server }}.flagcounter.com/count2/{{ fc.id }}/bg_FFFFFF/txt_000000/border_CCCCCC/columns_{{ fc_cols }}/maxflags_{{ fc_max }}/viewers_0/labels_1/pageviews_1/flags_0/percent_0/"
             alt="Flag Counter: visitors to xaheli.github.io by country"
-            loading="lazy"
+            width="220"
+            height="90"
           >
         </a>
-      </div>
-    {% endif %}
+      {% endif %}
+    </div>
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
