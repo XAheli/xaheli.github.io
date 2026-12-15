@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted at **AAAI 2026 Bridge LMReasoning**! 🎉
+Paper accepted at [AAAI 2026 Bridge LMReasoning](https://sites.google.com/view/aaai-2026-lmreasoning)! 🎉

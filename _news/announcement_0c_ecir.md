@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted at **ECIR 2026 IR-for-Good** (AgriIR)!
+Paper accepted at [IR for Good @ ECIR 2026](https://ecir2026.eu/calls/call-for-ir-for-good-papers) ([AgriIR](https://arxiv.org/abs/2604.16353))!

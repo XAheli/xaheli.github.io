@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Awarded the **IndiaAI Fellowship** for bachelor’s thesis research!
+Awarded the [IndiaAI Fellowship](https://fellowship.indiaai.gov.in/login) for bachelor’s thesis research!

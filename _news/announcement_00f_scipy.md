@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Talk *“Compiling Guardrails: LLM Safety Checks with torch.compile”* accepted at [SciPy India 2026](https://scipy.in/2026/); selected as reviewer for the [Social Sims with LLMs](https://sites.google.com/view/social-sims-with-llms/social-sim27) workshop @ AAAI 2027.
+Talk *“Compiling Guardrails: LLM Safety Checks with torch.compile”* accepted at [SciPy India 2026](https://scipy.in/2026/); selected as reviewer for the [Social Sims with LLMs](https://sites.google.com/view/social-sims-with-llms/social-sim27) workshop @ [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/).

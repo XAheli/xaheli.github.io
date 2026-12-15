@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started as a Summer Intern under **Dr. Priyesh Shukla at IIITH** on Quantum LLMs.
+Started as a Summer Intern under [Dr. Priyesh Shukla](https://www.iiit.ac.in/faculty/priyesh-shukla/) at [IIIT Hyderabad](https://www.iiit.ac.in/) on Quantum LLMs.

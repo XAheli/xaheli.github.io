@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Selected as a **Google Generation APAC Scholar**! 🫡
+Selected as a [Google Generation APAC Scholar](https://buildyourfuture.withgoogle.com/scholarships/generation-google-scholarship-apac)! 🫡

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Selected for **European Summer of Code (ESoC) 2025**! 🥳
+Selected for [European Summer of Code (ESoC) 2025](https://www.esoc.dev)! 🥳

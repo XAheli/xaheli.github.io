@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Came **1st** in the **UIDAI National Data Hackathon 2026**! 🥇
+Came **1st** in the [UIDAI National Data Hackathon 2026](https://event.data.gov.in/challenge/uidai-data-hackathon-2026/)! 🥇

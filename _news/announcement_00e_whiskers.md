@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Accepted to [WHISKERS](https://cat-alignment.com/programmes/whiskers/) — a Cambridge Alignment Theory / CAISH / Meridian AI safety intensive (SLT, interpretability, agent foundations).
+Accepted to [WHISKERS](https://cat-alignment.com/programmes/whiskers/), a Cambridge Alignment Theory / [CAISH](https://caish.org/) / [Meridian](https://www.meridiancambridge.org/) AI safety intensive (SLT, interpretability, agent foundations).

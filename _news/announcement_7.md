@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Selected as a **McKinsey NGWL 2025**!
+Selected as a [McKinsey NGWL 2025](https://www.mckinsey.com/careers/mckinsey-next-generation-women-leaders)!

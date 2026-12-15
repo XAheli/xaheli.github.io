@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Placed **4th** in the Apart Research AI Forecasting Hackathon! 🏅
+Placed **4th** in the [Apart Research AI Forecasting Hackathon](https://apartresearch.com/sprints/the-ai-forecasting-hackathon-2025-10-31-to-2025-11-02)! 🏅
