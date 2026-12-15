@@ -34,30 +34,40 @@ footer.sticky-bottom {
   }
 }
 
-// Mukul / Barron-style: no bar, one quiet grey line after content
+// Mukul / Barron-style: no bar, centered quiet grey 12px line
 footer.site-footer {
-  border: 0;
-  background: transparent;
-  padding: 2.25rem 0 1.75rem;
-  margin-top: 1.5rem;
+  border: 0 !important;
+  background: transparent !important;
+  padding: 2rem 0 1.5rem;
+  margin-top: 2rem;
 
   .container {
     text-align: center;
   }
 
   .site-footer__line {
-    margin: 0;
-    font-size: 0.75rem;
-    line-height: 1.5;
-    color: var(--global-text-color-light);
+    margin: 0 auto;
+    max-width: 100%;
+    text-align: center;
+    font-size: 12px !important;
+    line-height: 1.6;
+    font-weight: 400;
+    color: #888 !important;
   }
 
   a {
-    color: var(--global-text-color-light);
+    color: #888 !important;
 
     &:hover {
-      color: var(--global-theme-color);
+      color: var(--global-theme-color) !important;
       text-decoration: none;
     }
+  }
+}
+
+html[data-theme="dark"] footer.site-footer {
+  .site-footer__line,
+  a {
+    color: #9a9a9a !important;
   }
 }

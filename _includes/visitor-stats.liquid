@@ -1,9 +1,15 @@
 {% if site.visitor_map.enabled and site.visitor_map.id %}
-  <div class="visitor-stats" id="visitor-map-mount">
-    {% if site.visitor_map.stats_url %}
-      <p class="visitor-stats__more">
-        <a href="{{ site.visitor_map.stats_url }}" target="_blank" rel="noopener">Visitor stats</a>
-      </p>
-    {% endif %}
+  {% assign map_w = site.visitor_map.width | default: 200 %}
+  {% assign map_href = site.visitor_map.stats_url | default: 'https://mapmyvisitors.com/' %}
+  <div class="visitor-stats">
+    <a href="{{ map_href }}" title="Visitor map for xaheli.github.io" target="_blank" rel="noopener">
+      <img
+        class="visitor-stats__map"
+        src="https://mapmyvisitors.com/map.png?d={{ site.visitor_map.id }}&cl=ffffff&w={{ map_w }}&co=2b6cb0&cmo=63b3ed&cmn=48bb78&ct=1a202c"
+        alt="Visitor map for xaheli.github.io"
+        width="{{ map_w }}"
+        height="{{ map_w | times: 0.65 | round }}"
+      >
+    </a>
   </div>
 {% endif %}
