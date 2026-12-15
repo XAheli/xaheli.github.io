@@ -73,11 +73,11 @@ ninja.data = [{
             window.location.href = "/blog/2025/ravaani/";
           
         },
-      },{id: "post-just-a-moment",
+      },{id: "post-diffusion-models-for-gravitational-lensing-simulation",
         
-          title: 'Just a moment... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: 'Diffusion Models for Gravitational Lensing Simulation <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "",
+        description: "A walkthrough of using diffusion models to simulate gravitational lensing images.",
         section: "Posts",
         handler: () => {
           
@@ -161,8 +161,8 @@ ninja.data = [{
           section: "News",},{id: "news-named-regional-winner-asia-engineering-at-the-global-undergraduate-awards-2026-for-my-bachelor-s-thesis",
           title: 'Named Regional Winner (Asia), Engineering at the Global Undergraduate Awards 2026 for my...',
           description: "",
-          section: "News",},{id: "news-released-kernelopt-dispatch-aware-agentic-gpu-kernel-optimization-on-arxiv-arxiv-2609-30059",
-          title: 'Released KernelOPT (dispatch-aware agentic GPU kernel optimization) on arXiv (arXiv:2609.30059).',
+          section: "News",},{id: "news-released-kernelopt-a-profiling-guided-multi-agent-system-for-gpu-kernel-optimization-arxiv-2609-30059",
+          title: 'Released KernelOPT, a profiling-guided multi-agent system for GPU kernel optimization (arXiv:2609.30059).',
           description: "",
           section: "News",},{id: "news-talk-compiling-guardrails-llm-safety-checks-with-torch-compile-accepted-at-scipy-india-2026-selected-as-reviewer-for-the-social-sims-with-llms-workshop-aaai-2027",
           title: 'Talk “Compiling Guardrails: LLM Safety Checks with torch.compile” accepted at SciPy India 2026;...',
@@ -175,7 +175,7 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-kernelopt",
           title: 'KernelOPT',
-          description: "Dispatch-aware agentic search for GPU kernel optimization. arXiv preprint.",
+          description: "Profiling-guided multi-agent system for GPU kernel optimization. Geomean speedups of 1.40× / 1.15× / 1.07× over torch.compile on KernelBench L1/L2/L3 (NVIDIA H200).",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_kernelopt/";
             },},{id: "projects-quantspt",
