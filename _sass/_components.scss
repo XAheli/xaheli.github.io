@@ -248,67 +248,19 @@ html[data-theme="dark"] .news-modern .news-tag-new {
   align-items: center;
   margin-top: 2.5rem;
   margin-bottom: 1.25rem;
-  gap: 0.75rem;
+  gap: 0.5rem;
 
-  &__label {
-    margin: 0;
-    font-size: 0.85rem;
-    color: var(--global-text-color-light);
-  }
-
-  &__panel {
-    width: min(320px, 100%);
-    border: 1px solid var(--global-divider-color);
-    border-radius: 8px;
-    padding: 0.85rem 1rem 0.6rem;
-    background: var(--global-card-bg-color);
-  }
-
-  &__summary {
-    margin: 0 0 0.55rem;
-    font-size: 0.92rem;
-  }
-
-  &__range {
-    color: var(--global-text-color-light);
-    font-weight: 400;
-  }
-
-  &__list {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-
-  &__list li {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.28rem 0;
-    border-top: 1px solid var(--global-divider-color);
-    font-size: 0.92rem;
-  }
-
-  &__country {
-    color: var(--global-text-color);
-  }
-
-  &__count {
-    font-variant-numeric: tabular-nums;
-    font-weight: 700;
-    color: var(--global-text-color);
-  }
-
-  &__empty {
-    margin: 0;
-    font-size: 0.85rem;
-    color: var(--global-text-color-light);
+  #mapmyvisitors-widget,
+  .mapmyvisitors-map-container {
+    max-width: min(320px, 100%);
+    margin-left: auto;
+    margin-right: auto;
   }
 
   &__more {
-    margin: 0.55rem 0 0;
+    margin: 0.35rem 0 0;
     font-size: 0.8rem;
-    text-align: right;
+    order: 2;
   }
 }
 

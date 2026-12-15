@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Associate Software Engineer · Red Hat PyTorch
+subtitle:
 
 profile:
   align: right
@@ -31,7 +31,7 @@ latest_posts:
 
 Hi, I'm Aheli! (my name literally translates to _Grace_)
 
-Most days I'm in the [PyTorch](https://github.com/pytorch/pytorch) `torch.compile` stack — Dynamo, Inductor, and GPU kernels (CUDA / Triton / Helion) — or digging through hermetic CI when a perf number looks off. I also contribute upstream to PyTorch and a few related open-source projects.
+I'm an associate software engineer on the [PyTorch](https://github.com/pytorch/pytorch) team at [Red Hat](https://www.redhat.com/) in Bangalore. Most days I'm in the `torch.compile` stack — Dynamo, Inductor, and GPU kernels (CUDA / Triton / Helion) — or digging through hermetic CI when a perf number looks off. I also contribute upstream to PyTorch and a few related open-source projects.
 
 I majored in Electrical Engineering. My bachelor's thesis asked whether causal features generalize better for electric load forecasting; it received the [IndiaAI Fellowship](https://fellowship.indiaai.gov.in/login) and was named [Regional Winner (Asia), Engineering](https://undergraduateawards.com/regional-winners-2026/) at the [Global Undergraduate Awards](https://undergraduateawards.com/) 2026.
 

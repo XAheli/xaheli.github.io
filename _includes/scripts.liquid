@@ -5,6 +5,22 @@
   crossorigin="anonymous"
 ></script>
 
+{% if site.visitor_map.enabled and site.visitor_map.id %}
+  <!-- Official MapMyVisitors map widget (needs jQuery; mounts into #visitor-map-mount) -->
+  <script>
+    (function () {
+      var mount = document.getElementById('visitor-map-mount');
+      if (!mount) return;
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.id = 'mapmyvisitors';
+      s.src =
+        'https://mapmyvisitors.com/map.js?d={{ site.visitor_map.id }}&cl=ffffff&w=a';
+      mount.insertBefore(s, mount.firstChild);
+    })();
+  </script>
+{% endif %}
+
 <!-- Bootsrap & MDB scripts -->
 <script src="{{ '/assets/js/bootstrap.bundle.min.js' | relative_url }}"></script>
 <script
