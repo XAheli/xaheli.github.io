@@ -92,19 +92,6 @@ layout: default
       </div>
     {% endif %}
 
-    <!-- Visitor Map: image embed is more reliable than the JS globe widget -->
-    <div class="visitor-map">
-      <a href="https://mapmyvisitors.com/" title="Visit map for xaheli.github.io" target="_blank" rel="noopener">
-        <img
-          src="https://mapmyvisitors.com/map.png?d=0qr0tuYah5z5r5rcFTKpAKDg--qAKkqRowWSv8OVgdg&cl=ffffff&w=a&co=55a2d9&cmo=f53d74&cmn=18db18&ct=ffffff"
-          alt="Map of recent visitors to xaheli.github.io"
-          width="300"
-          height="200"
-          loading="lazy"
-        >
-      </a>
-    </div>
-
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
     {% endif %}
