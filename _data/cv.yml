@@ -1,10 +1,10 @@
 cv:
   name: Aheli Poddar
-  label: ML Researcher & Data Scientist
+  label: Associate Software Engineer · Red Hat PyTorch
   email: ahelipoddar2003@gmail.com
-  location: Kolkata, India
+  location: Bangalore, India
   image: ""
-  summary: Final year EE undergrad at IEM Kolkata with interests in machine learning, data science, and their applications in sustainability, healthcare, and economic forecasting.
+  summary: Associate Software Engineer on the Red Hat PyTorch team. Upstream PyTorch collaborator working on TorchDynamo/Inductor, GPU kernel performance, hermetic CI triage, and applied AI safety.
 
   social_networks:
     - network: GitHub
@@ -13,6 +13,8 @@ cv:
       username: ahelipoddar
     - network: X
       username: XAheli
+    - network: Google Scholar
+      username: 4BMvAzEAAAAJ
 
   sections:
     Education:
@@ -21,113 +23,146 @@ cv:
         url: https://iem.edu.in/
         area: Electrical Engineering
         studyType: B.Tech
-        start_date: 2021
-        end_date: 2025
+        start_date: 2022-09-01
+        end_date: 2026-06-01
         highlights:
-          - Senior EE Undergrad
-          - Focus on ML, Data Science, and AI applications
+          - "GPA 9.17/10.0; Dept. Rank 4 / 56 (third year)"
+          - "Alumni Merit Scholarship (100% fee waiver)"
+          - "Bachelor's thesis (causal features for load forecasting): IndiaAI Fellowship; GUA Regional Winner (Asia), Engineering"
 
     Experience:
       - company: Red Hat
-        position: PyTorch Team Intern
-        location: Remote
+        position: Associate Software Engineer, PyTorch
+        location: Bangalore, India
+        url: https://www.redhat.com/
         start_date: 2026-02-01
         end_date: present
         highlights:
-          - Working with the PyTorch team
+          - "50+ upstream PyTorch PRs (35+ merged) across Inductor, Dynamo, meta-tensor, and autograd; Collaborator (triage) access"
+          - "Device-agnostic accelerator enablement (PrivateUse1 torch.compile) and hw_classification migration across 30+ test files"
+          - "GPU kernel profiling / agentic optimization on NVIDIA H200 (DeepGEMM FP8, FlashAttention-3, SonicMoE)"
+          - "2nd Place (tied), PyTorch Docathon 2026; co-led ExecuTorch repository leaderboard"
+
+      - company: CORDA Democracy Fellowship
+        position: Research Fellow
+        location: Remote
+        url: https://cordademocracy.org/
+        start_date: 2026-04-01
+        end_date: 2026-04-30
+        summary: Odyssean Process for AI Governance
+        highlights:
+          - "Decision-support tools for citizens assemblies on AI governance"
+          - "Expert survey validation and sensitivity analysis on weighting methodology"
+
+      - company: European Summer of Code
+        position: Mentee
+        location: Berlin, Germany
+        url: https://www.esoc.dev
+        start_date: 2025-06-01
+        end_date: 2025-12-01
+        highlights:
+          - "Causal inference for industrial time series with GCOS AI and Electrolux"
+          - "Merged PRs to sktime and pgmpy (scoring methods, causal discovery)"
 
       - company: IIIT Hyderabad
-        position: Summer Research Intern
-        location: Hyderabad, India
+        position: Research Intern
+        location: India
         start_date: 2025-05-01
-        end_date: 2025-08-01
-        summary: Research on Quantum LLMs under Dr. Priyesh Shukla
+        end_date: 2025-07-01
+        summary: Mentor Dr. Priyesh Shukla
         highlights:
-          - Quantum Large Language Models (QLLMs)
-
-      - company: European Summer of Code (ESoC)
-        position: Open Source Contributor
-        location: Remote
-        start_date: 2025-06-01
-        end_date: 2025-09-01
-        highlights:
-          - Selected for ESoC 2025
+          - "Custom BERT + MPO weight compression; VQC / tensor-network topologies for transformers"
 
       - company: IIT Roorkee
-        position: Summer Research Intern
-        location: Roorkee, India
-        start_date: 2024-07-01
-        end_date: 2024-08-01
-        highlights:
-          - Developed BiLSTM models for economic growth nowcasting
-
-      - company: Acencore
-        position: Intern
+        position: SPARK Fellow, Summer Research Intern
         location: India
-        start_date: 2024-01-01
-        end_date: 2024-06-01
+        url: https://spark.iitr.ac.in/
+        start_date: 2024-05-01
+        end_date: 2024-07-01
+        summary: Mentor Dr. D. Bharat
         highlights:
-          - Recommendation systems
-
-      - company: KIT Germany
-        position: Research Intern
-        location: Germany
-        start_date: 2023-06-01
-        end_date: 2023-08-01
-        highlights:
-          - Quantum Optimization Algorithms
-
-      - company: IEM Labs
-        position: Research Intern
-        location: Kolkata, India
-        start_date: 2023-01-01
-        end_date: 2023-06-01
-        highlights:
-          - IoT-ML in medical diagnostics
+          - "BiLSTM GDP nowcasting (RMSE 0.165) with PSO / DE hyperparameter search"
 
     Awards:
+      - title: 2nd Place (tied) — PyTorch Docathon 2026
+        date: 2026-10-01
+        awarder: PyTorch Foundation
+        summary: Co-leader of the ExecuTorch repository board; 9 merged documentation PRs
+
+      - title: 1st Place — UIDAI National Data Hackathon 2026
+        date: 2026-03-01
+        awarder: UIDAI
+        summary: First place among 5,000+ teams
+
+      - title: Regional Winner (Asia), Engineering — GUA 2026
+        date: 2026-11-01
+        awarder: Global Undergraduate Awards
+        summary: Bachelor's thesis recognized and published in the GUA Awards Library
+
+      - title: IndiaAI Fellowship
+        date: 2026-05-01
+        awarder: IndiaAI
+        summary: National fellowship for bachelor's thesis research
+
+      - title: 4th Place — Apart Research AI Forecasting Hackathon
+        date: 2025-11-01
+        awarder: Apart Research
+        summary: ExogenousAI project
+
       - title: Google Generation APAC Scholar
         date: 2025-10-01
         awarder: Google
-        summary: Selected as a Google Generation APAC Scholar 2025
+        summary: Selected across Asia-Pacific for leadership and academic excellence
 
-      - title: McKinsey NGWL 2025
+      - title: McKinsey APAC Next Generation Women Leader
         date: 2025-05-01
         awarder: McKinsey & Company
-        summary: Selected as a McKinsey Next Generation Women Leader
-
-      - title: Best Paper Award
-        date: 2024-03-01
-        awarder: PJMT AI for Climate Change Conference
-        summary: Presented work on metaheuristic optimisation for weather forecasting
-
-      - title: 4th Place - AI Forecasting Hackathon
-        date: 2025-11-01
-        awarder: Apart Research
-        summary: Placed 4th in the Apart Research AI Forecasting Hackathon
+        summary: Recognition for leadership potential in technology
 
     Publications:
-      - title: Paper at AAAI 2026 Bridge LMReasoning
+      - title: "KernelOPT: Dispatch-Aware Agentic Search for GPU Kernel Optimization"
         authors:
           - Aheli Poddar
+          - Sanskar Prasad
+          - Arindam Samanta
+          - Subha Chakraborty
+          - Vishal Goyal
+          - Rohit Rathaur
+        releaseDate: 2026-09-01
+        summary: arXiv preprint (2609.30059); corresponding author
+
+      - title: Understanding Syllogistic Reasoning in LLMs
+        authors:
+          - Aheli Poddar
+          - Saptarshi Sahoo
+          - Sujata Ghosh
         releaseDate: 2025-12-15
         summary: Accepted at AAAI 2026 Bridge on LM Reasoning
 
+      - title: "AgriIR: Domain-Specific Knowledge Retrieval"
+        authors:
+          - Shuvam Banerji Seal
+          - Aheli Poddar
+          - Alok Mishra
+          - Dwaipayan Roy
+        releaseDate: 2026-04-01
+        summary: Accepted at IR for Good @ ECIR 2026
+
     Skills:
-      - name: Machine Learning
+      - name: Compilers & ML Frameworks
         level: Advanced
         icon: fa-solid fa-brain
-        keywords: "Deep Learning, NLP, Computer Vision, Transformers, LLMs, Quantum ML"
+        keywords: "PyTorch (Dynamo, Inductor, AOTAutograd, torch.compile), Triton, Helion, CUDA, vLLM, ExecuTorch"
 
-      - name: Data Science
+      - name: Kernels & Systems
         level: Advanced
-        icon: fa-solid fa-chart-line
-        keywords: "Python, PyTorch, TensorFlow, Pandas, Scikit-learn, Data Visualization"
+        icon: fa-solid fa-microchip
+        keywords: "Nsight Compute/Systems, cuBLAS/cuDNN, CUTLASS, DeepGEMM, FlashAttention, Docker/Podman, Slurm, Linux"
 
-      - name: Programming
+      - name: Languages
         level: Advanced
         icon: fa-solid fa-code
-        keywords: "Python, C++, SQL, Git, Docker, Linux"
+        keywords: "Python, C/C++, CUDA, Bash, SQL, LaTeX"
 
     Languages:
       - name: English
@@ -140,7 +175,7 @@ cv:
     Interests:
       - name: Research Interests
         icon: fa-solid fa-tag
-        keywords: "Machine Learning, Data Science, Sustainability, Healthcare AI, Economic Forecasting, Quantum Computing"
+        keywords: "GPU kernels/compilers, torch.compile, Inference systems, Applied AI safety, Causal ML"
 
       - name: Hobbies
         icon: fa-solid fa-heart

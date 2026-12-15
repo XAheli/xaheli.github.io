@@ -2,34 +2,51 @@
 layout: about
 title: about
 permalink: /
-subtitle: Senior EE Undergrad
+subtitle: Associate Software Engineer · Red Hat PyTorch
 
 profile:
   align: right
-  image: profile_headshot.jpg
-  image_circular: false # rectangular vertical image
+  image: profile/01_headshot.jpg
+  images:
+    - profile/01_headshot.jpg
+    - profile/02_outdoor.jpg
+    - profile/03_bw.jpg
+    - profile/04_bw2.jpg
+  image_circular: false
+  rotate_interval_ms: 3500
   more_info:
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: false
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: # leave blank to include all the news in the `_news` folder
+  enabled: true
+  scrollable: true
+  limit:
+  include_latest_posts: true
+  latest_posts_limit: 3
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
 Hi, I'm Aheli! (my name literally translates to _Grace_)
 
-I'm currently a final year undergrad in Electrical Engineering at IEM Kolkata. My interests lie at the intersection of **machine learning**, **data science**, and their applications in **sustainability**, **healthcare** and **economic forecasting**.
+I'm an **Associate Software Engineer** on the **Red Hat PyTorch** team in Bangalore. I work across **TorchDynamo / TorchInductor / torch.compile**, **GPU kernel performance** (CUDA, Triton, Helion), and hermetic CI performance triage — and I hold **Collaborator (triage)** access on upstream [PyTorch](https://github.com/pytorch/pytorch). Lately I'm also spending time on **inference stacks**, **agentic kernel optimization**, and **applied AI safety**.
 
-I've interned at **IIT Roorkee**, **Acencore**, **IEM Labs**, and **KIT Germany**, where I worked on projects ranging from economic growth nowcasting, recommendation systems, Quantum Optimization Algorithms to IoT-ML in medical diagnostics. I enjoy building and optimizing AI models that solve real-world problems, and I'm always looking for opportunities to learn and collaborate!
+I completed my B.Tech in Electrical Engineering at [IEM Kolkata](https://iem.edu.in/) (2022–2026; Dept. Rank 4). My bachelor's thesis on causal feature selection for electric load forecasting received the [IndiaAI Fellowship](https://fellowship.indiaai.gov.in/login) and was named [Regional Winner (Asia), Engineering](https://undergraduateawards.com/regional-winners-2026/) at the Global Undergraduate Awards 2026. Before Red Hat I researched at **IIIT Hyderabad** and **IIT Roorkee**, and contributed through **European Summer of Code** to [sktime](https://github.com/sktime/sktime) and [pgmpy](https://github.com/pgmpy/pgmpy).
 
-When I'm not building models or diving into data, you'll probably find me doing something creative or competitive. I used to be an inter-district swimmer and I still get a thrill from staying up late to catch Euro league matches. Music is a big part of my life — I'm trained in Hindustani classical and Rabindra Sangeet, and nothing beats unwinding with a good raga or Tagore song.
+When I'm not profiling kernels or chasing regressions, you'll probably find me doing something creative or competitive. I used to be an inter-district swimmer and I still stay up late for Euroleague matches. Music is a big part of my life — I'm trained in Hindustani classical and Rabindra Sangeet — and nothing beats unwinding with a good raga or Tagore song. I love painting and writing, and I'm always hunting for the next great film.
 
-I love painting and writing, and I'm always hunting for the next great film. For more on my research and projects, check out my [GitHub](https://github.com/XAheli) and [Projects](/projects/) page!
+<p class="bio-links">
+  <a href="mailto:ahelipoddar2003@gmail.com">Email</a> &nbsp;/&nbsp;
+  <a href="/assets/pdf/AheliPoddar_cv.pdf" target="_blank" rel="noopener">CV</a> &nbsp;/&nbsp;
+  <a href="https://scholar.google.com/citations?user=4BMvAzEAAAAJ" target="_blank" rel="noopener">Scholar</a> &nbsp;/&nbsp;
+  <a href="https://github.com/XAheli" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
+  <a href="https://www.linkedin.com/in/ahelipoddar" target="_blank" rel="noopener">LinkedIn</a> &nbsp;/&nbsp;
+  <a href="https://x.com/XAheli" target="_blank" rel="noopener">X</a> &nbsp;/&nbsp;
+  <a href="https://huggingface.co/xaheli" target="_blank" rel="noopener">HuggingFace</a> &nbsp;/&nbsp;
+  <a href="https://orcid.org/0009-0009-6262-4103" target="_blank" rel="noopener">ORCID</a> &nbsp;/&nbsp;
+  <a href="https://medium.com/@XAheli" target="_blank" rel="noopener">Medium</a> &nbsp;/&nbsp;
+  <a href="/blog/">Blog</a>
+</p>

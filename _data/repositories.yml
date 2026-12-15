@@ -5,7 +5,10 @@ repo_description_lines_max: 2
 
 github_repos:
   - XAheli/Logic-in-LLMs
+  - XAheli/quantspt
   - XAheli/ExogenousAI
-  - XAheli/Fernholz-SPT
+  - XAheli/SecLoyal
+  - XAheli/AiXBio
   - XAheli/Answering_Agri
   - XAheli/DeepLense_ML4SCI-GSoC25
+  - XAheli/torch-profiler

@@ -7,11 +7,11 @@ first_name: Aheli
 middle_name:
 last_name: Poddar
 contact_note: >
-  The quickest way to reach me is via email!
+  Best way to reach me: email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal website of Aheli Poddar — ML researcher, data scientist, and EE undergrad.
+  Personal website of Aheli Poddar — Associate Software Engineer on the Red Hat PyTorch performance team.
 footer_text: >
-keywords: aheli-poddar, machine-learning, data-science, academic-website, portfolio-website
+keywords: aheli-poddar, pytorch, red-hat, torch-compile, inductor, dynamo, gpu-kernels, ai-safety, academic-website
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🪁 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -453,7 +453,7 @@ third_party_libraries:
     version: "5.5.0"
   google_fonts:
     url:
-      fonts: "https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"
+      fonts: "https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Roboto+Slab:wght@300;400;500;700&family=Material+Icons&display=swap"
   highlightjs:
     integrity:
       css:

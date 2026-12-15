@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Joined **Red Hat PyTorch** team as an intern! ⛷️
+Joined **Red Hat** as Associate Software Engineer on the **PyTorch** team (Bangalore)! ⛷️

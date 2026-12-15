@@ -8,6 +8,9 @@ body {
   padding-bottom: 70px;
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
+  font-family: "Lato", Verdana, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
 
   h1,
   h2,
@@ -16,6 +19,8 @@ body {
   h5,
   h6 {
     scroll-margin-top: 66px;
+    font-family: "Lato", Verdana, Helvetica, sans-serif;
+    font-weight: 700;
   }
 }
 

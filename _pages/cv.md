@@ -2,10 +2,11 @@
 layout: page
 permalink: /cv/
 title: CV
-nav: true
+nav: false
 nav_order: 5
 description: My curriculum vitae.
 ---
+
 
 <!-- PDF download button -->
 <div class="text-right mb-3">

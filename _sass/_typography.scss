@@ -26,13 +26,24 @@ hr {
 table {
   td,
   th {
-    font-size: 1rem;
+    font-size: 0.95rem;
     padding: 1px 1rem 1px 0;
   }
 
   th {
     font-weight: bold;
   }
+}
+
+.post-title {
+  font-family: "Lato", Verdana, Helvetica, sans-serif !important;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.post-header .desc {
+  font-size: 1rem;
+  color: var(--global-text-color-light);
 }
 
 a,
