@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Enjoyed today’s [AlphaXiv](https://www.alphaxiv.org/) Paper Club at [IISc Bangalore](https://www.iisc.ac.in/)! Great discussion by [@imrahulmaddy](https://x.com/imrahulmaddy) and Swetha on how a small set of causal primitives can explain model behaviour while improving generalization and sample complexity. Missed [@Riddhiman003](https://x.com/Riddhiman003)’s talk :/
+Attended the [AlphaXiv](https://www.alphaxiv.org/) Paper Club at [IISc Bangalore](https://www.iisc.ac.in/). [Rahul Madhavan](https://x.com/imrahulmaddy) and Swetha presented work on explaining model behaviour with a small set of causal primitives, with implications for generalization and sample complexity.
