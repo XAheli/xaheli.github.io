@@ -84,6 +84,14 @@ module ExternalPosts
       src['posts'].each do |post|
         puts "...fetching #{post['url']}"
         content = fetch_content_from_url(post['url'])
+        # Prefer explicitly configured title/description — Medium/CF often returns
+        # challenge pages titled "Just a moment..." which would otherwise leak through.
+        if post['title'] && !post['title'].to_s.strip.empty?
+          content[:title] = post['title']
+        end
+        if post['description'] && !post['description'].to_s.strip.empty?
+          content[:summary] = post['description']
+        end
         content[:published] = parse_published_date(post['published_date'])
         create_document(site, src['name'], post['url'], content, src)
       end

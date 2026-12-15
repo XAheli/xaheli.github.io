@@ -92,6 +92,19 @@ layout: default
       </div>
     {% endif %}
 
+    <!-- Visitor map: compact image embed (JS globe was stuck on "loading data") -->
+    <div class="visitor-map">
+      <a href="https://mapmyvisitors.com/" title="Visitor map for xaheli.github.io" target="_blank" rel="noopener">
+        <img
+          src="https://mapmyvisitors.com/map.png?d=0qr0tuYah5z5r5rcFTKpAKDg--qAKkqRowWSv8OVgdg&cl=ffffff&w=a&co=2b6cb0&cmo=63b3ed&cmn=48bb78&ct=1a202c"
+          alt="Map of recent visitors to xaheli.github.io"
+          width="280"
+          height="180"
+          loading="lazy"
+        >
+      </a>
+    </div>
+
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
       {% include newsletter.liquid center=true %}
     {% endif %}

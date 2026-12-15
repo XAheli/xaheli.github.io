@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Released **KernelOPT** (dispatch-aware agentic GPU kernel optimization) on arXiv ([arXiv:2609.30059](https://arxiv.org/abs/2609.30059)).
+Released [KernelOPT](https://github.com/TorchedHat/KernelOPT), a profiling-guided multi-agent system for GPU kernel optimization ([arXiv:2609.30059](https://arxiv.org/abs/2609.30059)).

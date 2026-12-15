@@ -129,7 +129,7 @@ cv:
           - Vishal Goyal
           - Rohit Rathaur
         releaseDate: 2026-09-01
-        summary: arXiv preprint (2609.30059); corresponding author
+        summary: Profiling-guided multi-agent GPU kernel optimizer; KernelBench H200 results; corresponding author (arXiv 2609.30059)
 
       - title: Understanding Syllogistic Reasoning in LLMs
         authors:

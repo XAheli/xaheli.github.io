@@ -130,6 +130,7 @@ external_sources:
     posts:
       - url: https://medium.com/@XAheli/diffusion-models-for-gravitational-lensing-simulation-82f2ef0a36ef
         title: "Diffusion Models for Gravitational Lensing Simulation"
+        description: "A walkthrough of using diffusion models to simulate gravitational lensing images."
         published_date: 2025-05-15
     categories: [tech]
     tags: [machine-learning, deep-learning]
