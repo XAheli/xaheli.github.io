@@ -12,6 +12,17 @@
     color: var(--global-theme-color);
     font-size: 5rem;
   }
+
+  /* Match homepage subtitle (.post-header .desc): light grey, quiet */
+  h2 {
+    margin-top: 0.75rem;
+    margin-bottom: 0;
+    font-size: 1rem;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--global-text-color-light);
+  }
 }
 
 .tag-category-list {

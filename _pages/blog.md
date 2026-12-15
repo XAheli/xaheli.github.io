@@ -29,11 +29,29 @@ pagination:
   </div>
   {% endif %}
 
-{% if site.display_tags and site.display_tags.size > 0 or site.display_categories and site.display_categories.size > 0 %}
+{% comment %} Auto-collect tags/categories from posts (no hand-curated display_* lists). {% endcomment %}
+{% assign auto_tags = '' | split: '' %}
+{% assign auto_categories = '' | split: '' %}
+{% for post in site.posts %}
+  {% for tag in post.tags %}
+    {% unless auto_tags contains tag %}
+      {% assign auto_tags = auto_tags | push: tag %}
+    {% endunless %}
+  {% endfor %}
+  {% for category in post.categories %}
+    {% unless auto_categories contains category %}
+      {% assign auto_categories = auto_categories | push: category %}
+    {% endunless %}
+  {% endfor %}
+{% endfor %}
+{% assign auto_tags = auto_tags | sort %}
+{% assign auto_categories = auto_categories | sort %}
+
+{% if auto_tags.size > 0 or auto_categories.size > 0 %}
 
   <div class="tag-category-list">
     <ul class="p-0 m-0">
-      {% for tag in site.display_tags %}
+      {% for tag in auto_tags %}
         <li>
           <i class="fa-solid fa-hashtag fa-sm"></i> <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag }}</a>
         </li>
@@ -41,10 +59,10 @@ pagination:
           <p>&bull;</p>
         {% endunless %}
       {% endfor %}
-      {% if site.display_categories.size > 0 and site.display_tags.size > 0 %}
+      {% if auto_categories.size > 0 and auto_tags.size > 0 %}
         <p>&bull;</p>
       {% endif %}
-      {% for category in site.display_categories %}
+      {% for category in auto_categories %}
         <li>
           <i class="fa-solid fa-tag fa-sm"></i> <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}">{{ category }}</a>
         </li>
