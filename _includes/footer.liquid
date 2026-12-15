@@ -23,3 +23,14 @@
     </div>
   </footer>
 {% endif %}
+
+{% if site.visitor_map.enabled and site.visitor_map.id %}
+  <img
+    src="https://mapmyvisitors.com/map.png?d={{ site.visitor_map.id }}&cl=ffffff&w=1"
+    alt=""
+    width="1"
+    height="1"
+    style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;"
+    decoding="async"
+  >
+{% endif %}
