@@ -305,14 +305,10 @@ html[data-theme="dark"] .news-modern .news-tag-new {
     color: var(--global-text-color-light);
   }
 
-  &__label a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  &__label a:hover {
-    color: var(--global-theme-color);
-    text-decoration: underline;
+  &__more {
+    margin: 0.55rem 0 0;
+    font-size: 0.8rem;
+    text-align: right;
   }
 }
 

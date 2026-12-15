@@ -1,35 +1,29 @@
 {% assign vs = site.data.visitor_stats %}
-{% if site.visitor_map.enabled and site.visitor_map.id %}
+{% if site.visitor_map.enabled and vs and vs.countries and vs.countries.size > 0 %}
   <div class="visitor-stats">
-    <p class="visitor-stats__label">
-      {% if site.visitor_map.stats_url %}
-        <a href="{{ site.visitor_map.stats_url }}" target="_blank" rel="noopener">Visitors by country</a>
-      {% else %}
-        Visitors by country
+    <p class="visitor-stats__label">Visitors by country</p>
+    <div class="visitor-stats__panel">
+      {% if vs.pageviews and vs.pageviews > 0 %}
+        <p class="visitor-stats__summary">
+          <strong>{{ vs.pageviews }}</strong> pageviews
+          {% if vs.date_range %}
+            <span class="visitor-stats__range">· {{ vs.date_range }}</span>
+          {% endif %}
+        </p>
       {% endif %}
-    </p>
-
-    {% if vs and vs.countries and vs.countries.size > 0 %}
-      <div class="visitor-stats__panel">
-        {% if vs.pageviews and vs.pageviews > 0 %}
-          <p class="visitor-stats__summary">
-            <strong>{{ vs.pageviews }}</strong> pageviews
-            {% if vs.date_range %}
-              <span class="visitor-stats__range">· {{ vs.date_range }}</span>
-            {% endif %}
-          </p>
-        {% endif %}
-        <ul class="visitor-stats__list">
-          {% for row in vs.countries %}
-            <li>
-              <span class="visitor-stats__country">{{ row.name }}</span>
-              <span class="visitor-stats__count">{{ row.visits }}</span>
-            </li>
-          {% endfor %}
-        </ul>
-      </div>
-    {% else %}
-      <p class="visitor-stats__empty">Country totals appear after the next deploy once visits are recorded.</p>
-    {% endif %}
+      <ul class="visitor-stats__list">
+        {% for row in vs.countries %}
+          <li>
+            <span class="visitor-stats__country">{{ row.name }}</span>
+            <span class="visitor-stats__count">{{ row.visits }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+      {% if site.visitor_map.stats_url %}
+        <p class="visitor-stats__more">
+          <a href="{{ site.visitor_map.stats_url }}" target="_blank" rel="noopener">Full stats</a>
+        </p>
+      {% endif %}
+    </div>
   </div>
 {% endif %}
