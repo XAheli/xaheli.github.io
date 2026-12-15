@@ -30,13 +30,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-cv",
-          title: "CV",
-          description: "My curriculum vitae.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/cv/";
-          },
         },{id: "dropdown-bookshelf",
               title: "bookshelf",
               description: "",
@@ -153,29 +146,71 @@ ninja.data = [{
           section: "News",},{id: "news-paper-accepted-at-aaai-2026-bridge-lmreasoning",
           title: 'Paper accepted at AAAI 2026 Bridge LMReasoning! 🎉',
           description: "",
-          section: "News",},{id: "news-joined-red-hat-pytorch-team-as-an-intern-️",
-          title: 'Joined Red Hat PyTorch team as an intern! ⛷️',
+          section: "News",},{id: "news-paper-accepted-at-ecir-2026-ir-for-good-agriir",
+          title: 'Paper accepted at ECIR 2026 IR-for-Good (AgriIR)!',
           description: "",
-          section: "News",},{id: "projects-exogenousai",
+          section: "News",},{id: "news-joined-red-hat-as-associate-software-engineer-on-the-pytorch-team-bangalore-️",
+          title: 'Joined Red Hat as Associate Software Engineer on the PyTorch team (Bangalore)! ⛷️...',
+          description: "",
+          section: "News",},{id: "news-came-1st-in-the-uidai-national-data-hackathon-2026",
+          title: 'Came 1st in the UIDAI National Data Hackathon 2026! 🥇',
+          description: "",
+          section: "News",},{id: "news-awarded-the-indiaai-fellowship-for-bachelor-s-thesis-research",
+          title: 'Awarded the IndiaAI Fellowship for bachelor’s thesis research!',
+          description: "",
+          section: "News",},{id: "news-released-kernelopt-dispatch-aware-agentic-gpu-kernel-optimization-on-arxiv-arxiv-2609-30059",
+          title: 'Released KernelOPT (dispatch-aware agentic GPU kernel optimization) on arXiv (arXiv:2609.30059).',
+          description: "",
+          section: "News",},{id: "news-2nd-place-tied-at-the-pytorch-docathon-2026-co-led-the-executorch-leaderboard",
+          title: '2nd Place (tied) at the PyTorch Docathon 2026 — co-led the ExecuTorch leaderboard!...',
+          description: "",
+          section: "News",},{id: "news-named-regional-winner-asia-engineering-at-the-global-undergraduate-awards-2026-for-my-bachelor-s-thesis",
+          title: 'Named Regional Winner (Asia), Engineering at the Global Undergraduate Awards 2026 for my...',
+          description: "",
+          section: "News",},{id: "news-talk-compiling-guardrails-llm-safety-checks-with-torch-compile-accepted-at-scipy-india-2026-selected-as-reviewer-for-the-social-sims-with-llms-workshop-aaai-2027",
+          title: 'Talk “Compiling Guardrails: LLM Safety Checks with torch.compile” accepted at SciPy India 2026;...',
+          description: "",
+          section: "News",},{id: "news-accepted-to-whiskers-a-cambridge-alignment-theory-caish-meridian-ai-safety-intensive-slt-interpretability-agent-foundations",
+          title: 'Accepted to WHISKERS — a Cambridge Alignment Theory / CAISH / Meridian AI...',
+          description: "",
+          section: "News",},{id: "news-upstream-pytorch-merged-207131-tritonbenchmarker-and-187032-dynamo-protobuf-enum-descriptor-map-open-inductor-cold-gemm-autotune-proposal-207494",
+          title: 'Upstream PyTorch: merged #207131 (TritonBenchmarker) and #187032 (Dynamo protobuf enum / descriptor-map); open...',
+          description: "",
+          section: "News",},{id: "projects-kernelopt",
+          title: 'KernelOPT',
+          description: "Dispatch-aware agentic search for GPU kernel optimization. arXiv preprint.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_kernelopt/";
+            },},{id: "projects-quantspt",
+          title: 'quantspt',
+          description: "Open-source PyPI library implementing Fernholz Stochastic Portfolio Theory for functionally generated portfolios and relative arbitrage.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_quantspt/";
+            },},{id: "projects-secloyal",
+          title: 'SecLoyal',
+          description: "Probing covert LLM loyalties via mechanistic interpretability. Top 50% — Apart Research Secret Loyalties Hackathon.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_secloyal/";
+            },},{id: "projects-funcscreen",
+          title: 'FuncScreen',
+          description: "Evasion-resistant biosecurity screening with contrastive PLM embeddings. Top 25% — Apart Research AIxBio Hackathon.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_funcscreen/";
+            },},{id: "projects-exogenousai",
           title: 'ExogenousAI',
           description: "Quantitative framework for modeling AI capability timelines under exogenous policy and market shocks. 🏅 4th Place – Apart Research AI Forecasting Hackathon",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_exogenousai/";
-            },},{id: "projects-fernholz-spt-library",
-          title: 'Fernholz SPT Library',
-          description: "Open-source Python library implementing Stochastic Portfolio Theory for functionally generated portfolios and relative arbitrage strategies.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/2_fernholz_spt/";
+              window.location.href = "/projects/5_exogenousai/";
             },},{id: "projects-indicagri",
           title: 'IndicAgri',
           description: "Multi-modal RAG chatbot supporting 20+ Indian languages for agricultural advisory. 🏆 Top 14 Nationals – Capital One Launchpad Hackathon",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_indicagri/";
+              window.location.href = "/projects/6_indicagri/";
             },},{id: "projects-deeplense",
           title: 'DeepLense',
           description: "Ensemble DenseNet for gravitational lensing classification (96.4% accuracy) and VAE for synthetic astronomical image generation. GSoC 2025 Evaluation – ML4SCI",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/4_deeplense/";
+              window.location.href = "/projects/7_deeplense/";
             },},{
         id: 'social-email',
         title: 'email',
@@ -224,6 +259,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://www.kaggle.com/xaheli", "_blank");
+        },
+      },{
+        id: 'social-medium',
+        title: 'Medium',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://medium.com/@XAheli", "_blank");
         },
       },{
         id: 'social-huggingface',
