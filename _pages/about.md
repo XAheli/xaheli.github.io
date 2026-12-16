@@ -42,7 +42,7 @@ I've also gotten to collaborate with [Dr. Sujata Ghosh](https://www.isichennai.r
 When I'm not staring at Nsight traces, I'm usually doing something creative or competitive. I used to swim inter-district, I still stay up too late for Euroleague and I'm happiest with Hindustani classical / Rabindra Sangeet in the background. Painting, writing and hunting for the next great film fill whatever free evenings are left.
 
 <p class="bio-links">
-  <a href="mailto:ahelipoddar2003@gmail.com">Email</a> &nbsp;/&nbsp;
+  <a href="https://mail.google.com/mail/u/0/?fs=1&to=ahelipoddar2003@gmail.com&tf=cm" target="_blank" rel="noopener noreferrer">Email</a> &nbsp;/&nbsp;
   <a href="/assets/pdf/AheliPoddar_cv.pdf" target="_blank" rel="noopener">CV</a> &nbsp;/&nbsp;
   <a href="https://scholar.google.com/citations?user=4BMvAzEAAAAJ" target="_blank" rel="noopener">Scholar</a> &nbsp;/&nbsp;
   <a href="https://github.com/XAheli" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp;
