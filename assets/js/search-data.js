@@ -265,10 +265,31 @@ ninja.data = [{
           window.open("https://medium.com/@XAheli", "_blank");
         },
       },{
+        id: 'social-work',
+        title: 'Work',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.redhat.com/en/authors/aheli-poddar", "_blank");
+        },
+      },{
+        id: 'social-blogger',
+        title: 'Blogger',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.alphaxiv.org/@aheli-poddar", "_blank");
+        },
+      },{
         id: 'social-huggingface',
         title: 'Huggingface',
         section: 'Socials',
         handler: () => {
           window.open("https://huggingface.co/xaheli", "_blank");
+        },
+      },{
+        id: 'social-wikidata',
+        title: 'Wikidata',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.wikidata.org/wiki/", "_blank");
         },
       },];
