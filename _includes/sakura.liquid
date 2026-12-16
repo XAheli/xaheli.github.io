@@ -38,9 +38,11 @@
           <image href="{{ art | relative_url | bust_file_cache }}" width="100%" height="100%"/>
           {% comment %}Counter-rotate the lower corner so petals fall toward the bottom of the screen.{% endcomment %}
           {% for petal in petals %}
+            {% assign phase = forloop.index | times: 2.3 %}
+            {% if corner == 'bl' %}{% assign phase = phase | plus: 4 %}{% endif %}
             {% assign start = petal | split: ' ' %}
             <g transform="translate({{ start[0] }} {{ start[1] }}){% if corner == 'bl' %} rotate(180){% endif %}">
-              <g class="sakura__float" style="--phase: -{{ forloop.index | times: 2.3 }}s; --period: {{ forloop.index | plus: 9 }}s">
+              <g class="sakura__float" style="--phase: -{{ phase }}s; --period: {{ forloop.index | plus: 9 }}s">
                 <use href="#sakura-petal" transform="rotate({{ forloop.index | times: 61 }})"/>
               </g>
             </g>
