@@ -15,21 +15,36 @@
       {% comment %}Hover ellipses follow the flower clusters in each painting (center x, y and radii).{% endcomment %}
       {% if size == 1 %}
         {% assign art = '/assets/img/sakura-wash.webp' %}
-        {% assign bounds = '360 350' %}
-        {% assign clusters = '32 260 10 7,58 244 9 9,56 215 11 9,107 146 21 16,132 155 21 19,104 186 23 17,146 185 28 22,143 223 28 20,95 252 27 15,179 119 38 31,192 158 30 20,205 218 17 14,238 146 28 28,238 113 21 16,267 119 18 19,301 158 32 30,328 189 15 12,264 212 13 11,288 250 16 15,233 286 10 15,304 42 21 16,271 35 13 9'
+        {% assign bounds = '400 340' %}
+        {% assign clusters = '63 68 20 10,110 60 27 17,152 57 21 24,202 58 29 29,251 69 24 26,300 78 19 17,81 173 22 14,107 139 27 15,163 124 30 31,201 112 28 22,254 116 27 21,149 208 26 15,190 178 30 25,235 164 23 17,340 96 27 25,373 125 26 23,333 158 24 23,311 203 25 24,347 213 20 24,288 257 14 17'
           | split: ','
         %}
+        {% if corner == 'tr' %}
+          {% assign petals = '97 151,181 197,250 160,324 218,143 91' | split: ',' %}
+        {% else %}
+          {% assign petals = '64 172,128 56,258 157,290 231,177 105' | split: ',' %}
+        {% endif %}
       {% else %}
         {% assign art = '/assets/img/sakura-sprig.webp' %}
         {% assign bounds = '50 120' %}
+        {% assign petals = '17 47,32 70' | split: ',' %}
         {% assign clusters = '25 12 23 13,15 49 10 9,39 66 10 11,15 89 12 9,11 104 6 6' | split: ',' %}
       {% endif %}
       <svg class="sakura__corner sakura__corner--{{ corner }} sakura__size-{{ size }}" viewBox="0 0 {{ bounds }}" focusable="false">
         <g class="sakura__sway">
-          <image href="{{ art | relative_url | bust_file_cache }}" width="100%" height="100%"/>
           {% if size == 1 %}
-            <image class="sakura__twig" href="{{ '/assets/img/sakura-twig.webp' | relative_url }}" x="219" y="208" width="106" height="100"/>
+            <image class="sakura__spray" href="{{ '/assets/img/sakura-spray.webp' | relative_url | bust_file_cache }}" x="210" width="190" height="310"/>
           {% endif %}
+          <image href="{{ art | relative_url | bust_file_cache }}" width="100%" height="100%"/>
+          {% comment %}Counter-rotate the lower corner so petals fall toward the bottom of the screen.{% endcomment %}
+          {% for petal in petals %}
+            {% assign start = petal | split: ' ' %}
+            <g transform="translate({{ start[0] }} {{ start[1] }}){% if corner == 'bl' %} rotate(180){% endif %}">
+              <g class="sakura__float" style="--phase: -{{ forloop.index | times: 2.3 }}s; --period: {{ forloop.index | plus: 9 }}s">
+                <use href="#sakura-petal" transform="rotate({{ forloop.index | times: 61 }})"/>
+              </g>
+            </g>
+          {% endfor %}
           {% for cluster in clusters %}
             {% assign p = cluster | split: ' ' %}
             <g class="sakura__bloom" transform="translate({{ p[0] }} {{ p[1] }})">

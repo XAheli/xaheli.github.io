@@ -107,20 +107,21 @@ ul.task-list input[type="checkbox"] {
 
 .sakura__corner {
   position: absolute;
-  width: min(360px, 50vw - 465px, 50vh);
-  opacity: 0.55;
+  width: min(410px, 50vw - 447px, 53vh);
+  opacity: 0.36;
   overflow: visible;
 }
 
 .sakura__corner--tr {
   top: 56px;
-  right: 0;
+  right: -18px;
 }
 
 .sakura__corner--bl {
   bottom: 0;
-  left: 0;
+  left: -18px;
   transform: rotate(180deg);
+  --offset: -4s;
   --drift: 3px, -5px;
   --fall: -9px, -32px;
 }
@@ -133,6 +134,9 @@ ul.task-list input[type="checkbox"] {
   .post--about {
     padding-inline: calc(min(8vw, 47px) - 10px);
   }
+  .sakura__corner--tr {
+    right: 0;
+  }
   .sakura__size-1 {
     display: none;
   }
@@ -142,10 +146,12 @@ ul.task-list input[type="checkbox"] {
     --fall: 1px, 22px;
   }
   .sakura__corner--bl {
+    left: 0;
     --fall: -1px, -22px;
   }
 }
 
+.sakura__float,
 .sakura__drop {
   pointer-events: none;
   opacity: 0;
@@ -163,13 +169,21 @@ ul.task-list input[type="checkbox"] {
   .sakura__size-2 .sakura__sway {
     animation-name: sakura-sprig;
   }
-  .sakura__twig {
-    transform-origin: 287px 208px;
+  .sakura__spray {
+    transform-origin: 384px 25px;
     animation: sakura-flutter 5.7s ease-in-out infinite alternate;
   }
-  .sakura__corner--bl .sakura__twig {
+  .sakura__corner--bl .sakura__spray {
     animation-delay: -2s;
     animation-duration: 6.7s;
+  }
+  .sakura__float {
+    animation: sakura-float var(--period) ease-in-out infinite;
+    animation-delay: calc(var(--phase) + var(--offset, 0s));
+  }
+  .sakura__size-2 .sakura__float {
+    --side: 8px;
+    --down: 52px;
   }
   .sakura__bloom {
     pointer-events: visiblePainted;
@@ -224,6 +238,32 @@ ul.task-list input[type="checkbox"] {
   }
   48% {
     transform: rotate(2.5deg);
+  }
+}
+
+@keyframes sakura-float {
+  0% {
+    transform: rotate(0deg) scale(0.55);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.9;
+  }
+  24% {
+    transform: translate(var(--side, 18px), calc(var(--down, 112px) * 0.36)) rotate(65deg) scale(0.92, 0.56);
+  }
+  40% {
+    transform: translate(calc(-1 * var(--side, 18px)), calc(var(--down, 112px) * 0.28)) rotate(122deg) scale(0.78);
+    opacity: 0.85;
+  }
+  60% {
+    transform: translate(4px, calc(var(--down, 112px) * 0.75)) rotate(205deg) scale(0.48, 0.95);
+    opacity: 0.7;
+  }
+  78%,
+  100% {
+    transform: translate(calc(-1 * var(--side, 18px)), var(--down, 112px)) rotate(290deg) scale(0.65);
+    opacity: 0;
   }
 }
 
