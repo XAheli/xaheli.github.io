@@ -90,6 +90,14 @@
   <script>
     initTheme();
   </script>
+{% else %}
+  <!-- Search, tables and chart scripts query the theme even when switching is disabled. -->
+  <meta name="color-scheme" content="only light">
+  <script>
+    function determineComputedTheme() {
+      return 'light';
+    }
+  </script>
 {% endif %}
 
 {% if page.map %}
@@ -111,16 +119,20 @@
     href="{{ site.third_party_libraries.highlightjs.url.css.light }}"
     integrity="{{ site.third_party_libraries.highlightjs.integrity.css.light }}"
     crossorigin="anonymous"
-    media="screen and (prefers-color-scheme: light)"
+    {% if site.enable_darkmode %}
+      media="screen and (prefers-color-scheme: light)"
+    {% endif %}
   >
-  <link
-    defer
-    rel="stylesheet"
-    href="{{ site.third_party_libraries.highlightjs.url.css.dark }}"
-    integrity="{{ site.third_party_libraries.highlightjs.integrity.css.dark }}"
-    crossorigin="anonymous"
-    media="screen and (prefers-color-scheme: dark)"
-  >
+  {% if site.enable_darkmode %}
+    <link
+      defer
+      rel="stylesheet"
+      href="{{ site.third_party_libraries.highlightjs.url.css.dark }}"
+      integrity="{{ site.third_party_libraries.highlightjs.integrity.css.dark }}"
+      crossorigin="anonymous"
+      media="screen and (prefers-color-scheme: dark)"
+    >
+  {% endif %}
   <link
     defer
     rel="stylesheet"
