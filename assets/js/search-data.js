@@ -44,8 +44,8 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/paintings/";
               },
-            },{id: "dropdown-films",
-              title: "films",
+            },{id: "dropdown-films-amp-music",
+              title: "films &amp; music",
               description: "",
               section: "Dropdown",
               handler: () => {
