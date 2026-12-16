@@ -29,7 +29,7 @@ latest_posts:
   enabled: false
 ---
 
-Hi, I'm Aheli (অহেলী)!
+Hi, I'm Aheli (অহেলী)! (my name literally translates to _Grace_)
 
 I'm an associate software engineer on the [PyTorch](https://github.com/pytorch/pytorch) team at [Red Hat](https://www.redhat.com/). Most days I'm in the `torch.compile` stack looking into Dynamo, Inductor and GPU kernels (CUDA / Triton / Helion) or digging through hermetic CI when a perf number looks off. I am an upstream collaborator to PyTorch and a few related [PyTorch Foundation](https://pytorch.org/foundation/) projects.
 
