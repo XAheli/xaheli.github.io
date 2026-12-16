@@ -11,7 +11,6 @@ profile:
     - profile/01_headshot.jpg
     - profile/02_outdoor.jpg
     - profile/03_bw.jpg
-    - profile/04_bw2.jpg
     - profile/05_trek.jpg
   image_circular: false
   rotate_interval_ms: 3500
