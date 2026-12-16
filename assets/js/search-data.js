@@ -290,6 +290,6 @@ ninja.data = [{
         title: 'Wikidata',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.wikidata.org/wiki/", "_blank");
+          window.open("https://www.wikidata.org/wiki/Q142621564", "_blank");
         },
       },];
