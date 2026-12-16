@@ -244,4 +244,28 @@
         "@context": "https://schema.org"
     }
   </script>
+
+  {% comment %} Dedicated Person entity for Knowledge Graph / entity home {% endcomment %}
+  {% if page.url == '/' or page.permalink == '/' %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "{{ author_name }}",
+        "url": "{{ site.url }}{{ site.baseurl }}/",
+        "image": "{{ site.url }}{{ site.baseurl }}/assets/img/profile/01_headshot.jpg",
+        "jobTitle": "Associate Software Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Red Hat",
+          "url": "https://www.redhat.com/"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Institute of Engineering & Management"
+        },
+        "sameAs": {{ sameaslinks | jsonify }}
+      }
+    </script>
+  {% endif %}
 {% endif %}
