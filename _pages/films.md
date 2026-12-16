@@ -1,9 +1,9 @@
 ---
 layout: page
-title: films
+title: films & music
 permalink: /films/
-description: Films I love and recommend.
+description: Films and music I love and recommend.
 nav: false
 ---
 
-My favorite films and recommendations. _Coming soon!_
+My favorite films, albums, and songs. _Coming soon!_

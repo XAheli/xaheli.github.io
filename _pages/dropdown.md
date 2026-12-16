@@ -11,6 +11,6 @@ children:
   - title: paintings & photography
     permalink: /paintings/
   - title: divider
-  - title: films
+  - title: films & music
     permalink: /films/
 ---
