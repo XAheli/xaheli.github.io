@@ -120,24 +120,23 @@ layout: default
       }, interval);
     });
 
-    // Sakura: hover a petal → short fall + fade, then reappear swaying
-    var petals = document.querySelectorAll('.sakura__petal');
-    if (!petals.length) return;
+    // Sakura: hover a blossom → short fall + fade, then reappear on the branch
+    var blooms = document.querySelectorAll('.sakura__bloom');
+    if (!blooms.length) return;
     var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    petals.forEach(function (petal) {
-      petal.addEventListener('mouseenter', function () {
-        if (petal.classList.contains('is-falling')) return;
-        petal.classList.add('is-falling');
+    blooms.forEach(function (bloom) {
+      bloom.addEventListener('mouseenter', function () {
+        if (bloom.classList.contains('is-falling')) return;
+        bloom.classList.add('is-falling');
         var done = function () {
-          petal.removeEventListener('animationend', done);
-          petal.classList.remove('is-falling');
-          // brief hide so respawn isn't abrupt
-          petal.style.visibility = 'hidden';
+          bloom.removeEventListener('animationend', done);
+          bloom.classList.remove('is-falling');
+          bloom.style.visibility = 'hidden';
           window.setTimeout(function () {
-            petal.style.visibility = '';
-          }, reduce ? 200 : 450);
+            bloom.style.visibility = '';
+          }, reduce ? 200 : 500);
         };
-        petal.addEventListener('animationend', done);
+        bloom.addEventListener('animationend', done);
       });
     });
   })();
