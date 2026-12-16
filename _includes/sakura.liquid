@@ -1,197 +1,88 @@
-{% comment %}
-  Viewport-corner sakura branches (homepage only).
-  Light pink / medium pink blossoms on a light grey-brown branch; branch sways;
-  hover a blossom → short fall + fade before the profile photos.
-{% endcomment %}
 <div class="sakura" aria-hidden="true">
-  {% comment %} Top-right branch {% endcomment %}
-  <div class="sakura__corner sakura__corner--tr">
-    <svg class="sakura__branch" viewBox="0 0 220 200" width="220" height="200" focusable="false">
-      <defs>
-        <linearGradient id="sakura-pink-light" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#ffe4ec"/>
-          <stop offset="55%" stop-color="#f8bbd0"/>
-          <stop offset="100%" stop-color="#f48fb1"/>
-        </linearGradient>
-        <linearGradient id="sakura-pink-mid" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#f8bbd0"/>
-          <stop offset="60%" stop-color="#f48fb1"/>
-          <stop offset="100%" stop-color="#ec407a"/>
-        </linearGradient>
-      </defs>
-      <g class="sakura__sway" transform-origin="210 12">
-        <!-- branch -->
-        <path
-          class="sakura__wood"
-          d="M215 8 C175 28 145 22 112 48 C88 66 62 70 28 92
-             C60 74 88 72 112 56 C145 32 176 36 210 18 Z"
-        />
-        <path
-          class="sakura__wood sakura__wood--thin"
-          d="M148 36 C132 58 118 74 96 92 C116 78 134 58 152 40 Z"
-        />
-        <path
-          class="sakura__wood sakura__wood--thin"
-          d="M96 58 C78 46 62 40 42 36 C60 44 74 50 90 62 Z"
-        />
-        <!-- blossoms (hover targets) -->
-        <g transform="translate(198 22) scale(1.15)">
-          <g class="sakura__bloom" data-tone="light">
-          <path fill="url(#sakura-pink-light)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-light)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-light)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-light)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-light)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="2.1" fill="#fce4ec"/>
-          <circle cx="0" cy="0" r="1.1" fill="#f48fb1" opacity="0.85"/>
-        </g>
-        </g>
-        <g transform="translate(164 34) scale(1)">
-          <g class="sakura__bloom" data-tone="mid">
-          <path fill="url(#sakura-pink-mid)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="2" fill="#ffe4ec"/>
-          <circle cx="0" cy="0" r="1" fill="#ec407a" opacity="0.75"/>
-        </g>
-        </g>
-        <g transform="translate(132 52) scale(0.95)">
-          <g class="sakura__bloom" data-tone="light">
-          <path fill="url(#sakura-pink-light)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-light)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-light)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-light)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-light)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.9" fill="#fce4ec"/>
-        </g>
-        </g>
-        <g transform="translate(108 70) scale(0.85)">
-          <g class="sakura__bloom" data-tone="mid">
-          <path fill="url(#sakura-pink-mid)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.8" fill="#ffe4ec"/>
-        </g>
-        </g>
-        <g transform="translate(78 78) scale(0.75)">
-          <g class="sakura__bloom" data-tone="light">
-          <path fill="url(#sakura-pink-light)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-light)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-light)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-light)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-light)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.6" fill="#fce4ec"/>
-        </g>
-        </g>
-        <g transform="translate(52 52) scale(0.7)">
-          <g class="sakura__bloom" data-tone="mid">
-          <path fill="url(#sakura-pink-mid)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-mid)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.5" fill="#ffe4ec"/>
-        </g>
-        </g>
+  <svg width="0" height="0" focusable="false">
+    <defs>
+      <linearGradient id="sakura-shell" x1="0" y1="0" x2=".35" y2="1">
+        <stop stop-color="#fff4f6"/>
+        <stop offset=".56" stop-color="#ffd5e2"/>
+        <stop offset="1" stop-color="#ef769e"/>
+      </linearGradient>
+      <linearGradient id="sakura-rose" x1="0" y1="0" x2=".25" y2="1">
+        <stop stop-color="#ffdfeb"/>
+        <stop offset=".6" stop-color="#f8aaca"/>
+        <stop offset="1" stop-color="#dc587e"/>
+      </linearGradient>
+      <g id="sakura-petal">
+        <path d="M0 1C-4-2-13-11-7-17Q-4-20-1-19L1-16L3-19C13-18 10-6 0 1Z" stroke="#ef9eb6" stroke-width=".45"/>
+        <path d="M-4-13Q-3-7 0 0L4-12L0-4Z" fill="#d84d7c" opacity=".22"/>
       </g>
-    </svg>
-  </div>
+      <g id="sakura-filaments" stroke="#ac4662" stroke-width=".65" fill="#efbd62">
+        <path d="M0 0L-4-6M0 0L0-9M0 0L3-6"/>
+        <circle cx="-4" cy="-6" r="1"/><circle cy="-9" r="1.1"/><circle cx="3" cy="-6" r=".9"/>
+      </g>
+      <g id="sakura-flower">
+        <use href="#sakura-petal"/>
+        <use href="#sakura-petal" transform="rotate(72) scale(1 .9)"/>
+        <use href="#sakura-petal" transform="rotate(143) scale(1.1 1)"/>
+        <use href="#sakura-petal" transform="rotate(218)"/>
+        <use href="#sakura-petal" transform="rotate(288) scale(.98 1.06)"/>
+        <circle r="3.6" fill="#d45178"/>
+        {% for i in (0..4) %}
+          <use href="#sakura-filaments" transform="rotate({{ i | times: 72 }})"/>
+        {% endfor %}
+        <circle r="1.8" fill="#ffcf85"/>
+      </g>
+      <g id="sakura-bud">
+        <path d="M0 1C-14-12 0-23 5-14Q9-7 0 1" fill="url(#sakura-rose)"/>
+        <path d="M0 3Q-5-2-6-9L0-3L5-8Q4-1 0 3" fill="#ad6061"/>
+      </g>
+    </defs>
+  </svg>
 
-  {% comment %} Bottom-left branch (mirrored) {% endcomment %}
-  <div class="sakura__corner sakura__corner--bl">
-    <svg class="sakura__branch" viewBox="0 0 220 200" width="220" height="200" focusable="false">
-      <defs>
-        <linearGradient id="sakura-pink-light-bl" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#ffe4ec"/>
-          <stop offset="55%" stop-color="#f8bbd0"/>
-          <stop offset="100%" stop-color="#f48fb1"/>
-        </linearGradient>
-        <linearGradient id="sakura-pink-mid-bl" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stop-color="#f8bbd0"/>
-          <stop offset="60%" stop-color="#f48fb1"/>
-          <stop offset="100%" stop-color="#ec407a"/>
-        </linearGradient>
-      </defs>
-      <g class="sakura__sway sakura__sway--bl" transform-origin="10 188">
-        <path
-          class="sakura__wood"
-          d="M5 192 C45 172 75 178 108 152 C132 134 158 130 192 108
-             C160 126 132 128 108 144 C75 168 44 164 10 182 Z"
-        />
-        <path
-          class="sakura__wood sakura__wood--thin"
-          d="M72 164 C88 142 102 126 124 108 C104 122 86 142 68 160 Z"
-        />
-        <path
-          class="sakura__wood sakura__wood--thin"
-          d="M124 142 C142 154 158 160 178 164 C160 156 146 150 130 138 Z"
-        />
-        <g transform="translate(22 178) scale(1.1)">
-          <g class="sakura__bloom" data-tone="light">
-          <path fill="url(#sakura-pink-light-bl)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="2" fill="#fce4ec"/>
-          <circle cx="0" cy="0" r="1" fill="#f48fb1" opacity="0.85"/>
+  {% assign corners = 'tr,bl' | split: ',' %}
+  {% for corner in corners %}
+    {% for size in (1..2) %}
+      <svg
+        class="sakura__corner sakura__corner--{{ corner }} sakura__size-{{ size }}"
+        viewBox="0 0 {% if size == 1 %}360 250{% else %}48 176{% endif %}"
+        focusable="false"
+      >
+        <g class="sakura__sway">
+          {% if size == 1 %}
+          <path fill="#996044" d="M375-14Q340 12 306 25L291 36Q268 37 242 56L214 72Q181 77 147 97Q128 108 104 108L80 117L43 124L82 120L106 113Q132 113 151 103Q185 85 219 82L252 65Q272 50 300 48L318 36Q347 26 375 9Z"/>
+          <path fill="#d59872" d="M363 1L308 28L294 39Q270 40 239 62L212 75L180 85L218 77L250 59Q276 43 297 43L311 33Z"/>
+          <path fill="#a26a4e" d="M266 51Q298 66 284 111L270 143Q254 158 244 184L219 214L247 186Q260 159 275 147L291 113Q302 69 286 44ZM201 78Q168 72 154 58L111 41L151 62Q166 78 190 85ZM152 98L143 137Q128 148 119 174L147 140L158 97Z"/>
+          <g fill="none" stroke="#ac7051" stroke-linecap="round" stroke-width="2.3">
+            <path d="M88 117Q64 106 47 93M65 121L34 145M106 110L89 143M121 106Q110 92 86 85M145 136L159 162M131 153L98 164M155 61L143 31M130 51L94 55M182 77L179 46M216 77L200 110L175 126M202 107L220 134M237 66L224 37L201 24M226 41L249 22M288 106L263 96L245 108M264 96L255 79M274 142Q298 137 316 107L334 93M306 122L332 134M249 179L224 172L203 186M242 189L251 213M302 39Q336 50 339 74"/>
+          </g>
+          <use href="#sakura-bud" transform="translate(47 93) rotate(-54)"/>
+          <use href="#sakura-bud" transform="translate(34 145) rotate(-124)"/>
+          <use href="#sakura-bud" transform="translate(143 31) rotate(-21)"/>
+          <use href="#sakura-bud" transform="translate(98 164) rotate(-116)"/>
+          <use href="#sakura-bud" transform="translate(201 24) rotate(-45)"/>
+          <use href="#sakura-bud" transform="translate(334 93) rotate(51)"/>
+          <use href="#sakura-bud" transform="translate(251 213) rotate(160)"/>
+          <use href="#sakura-bud" transform="translate(203 186) rotate(-120)"/>
+
+          {% comment %}Each spray lists flower x, y, angle, width and height scales. Alternate the two petal washes.{% endcomment %}
+          {% assign flowers = '45 124 28 .94 .74,89 140 5 .92 .78,68 113 -24 1.05 1,86 85 36 .69 .48,104 106 13 1.18 1.08,96 53 -16 .84 .64,115 42 16 .91 .88,144 60 28 .75 .62,179 46 12 .65 .49,119 174 21 .89 .7,159 162 -8 .74 .53,139 145 8 1.13 .96,176 125 42 .87 .76,220 134 10 .83 .56,200 111 -8 1.13 1.07,249 22 11 .75 .59,226 41 -20 1 .91,245 108 21 .78 .57,255 79 46 .88 .78,279 100 11 1.13 .98,339 74 -13 .88 .69,332 134 10 .76 .61,310 115 35 .96 .97,219 214 23 .95 .72,224 172 -13 .78 .68,247 186 6 1.08 1.02,275 144 13 .72 .55,67 136 -25 .71 .51,264 113 38 .84 .75,123 62 18 .74 .59,234 204 23 .76 .65' | split: ',' %}
+          {% else %}
+            <path fill="#996044" d="M52-6Q17 33 21 69L14 102L24 151L17 102L25 70Q22 34 54 7"/>
+            <path fill="none" stroke="#ac7051" stroke-width="1.6" d="M27 38L11 26M23 67L34 54M17 101L30 86M21 133L9 124"/>
+            <use href="#sakura-bud" transform="translate(11 26) rotate(-16) scale(.7)"/>
+            <use href="#sakura-bud" transform="translate(9 124) rotate(-21) scale(.65)"/>
+            {% assign flowers = '32 28 10 .6 .52,15 44 21 .55 .4,33 56 8 .57 .55,18 71 15 .49 .37,30 87 -16 .62 .56,14 99 4 .57 .48,27 133 33 .49 .4,21 151 8 .65 .58' | split: ',' %}
+          {% endif %}
+          {% for flower in flowers %}
+            {% assign p = flower | split: ' ' %}
+            <g class="sakura__bloom" transform="translate({{ p[0] }} {{ p[1] }})" fill="url(#sakura-{% cycle 'shell', 'rose' %})">
+              <ellipse rx="{{ p[3] | times: 18 }}" ry="{{ p[4] | times: 18 }}" fill="transparent"/>
+              <g class="sakura__drop">
+                <use href="#sakura-flower" transform="rotate({{ p[2] }}) scale({{ p[3] }} {{ p[4] }})"/>
+              </g>
+            </g>
+          {% endfor %}
         </g>
-        </g>
-        <g transform="translate(56 166) scale(1)">
-          <g class="sakura__bloom" data-tone="mid">
-          <path fill="url(#sakura-pink-mid-bl)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.9" fill="#ffe4ec"/>
-        </g>
-        </g>
-        <g transform="translate(88 148) scale(0.95)">
-          <g class="sakura__bloom" data-tone="light">
-          <path fill="url(#sakura-pink-light-bl)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.8" fill="#fce4ec"/>
-        </g>
-        </g>
-        <g transform="translate(112 130) scale(0.85)">
-          <g class="sakura__bloom" data-tone="mid">
-          <path fill="url(#sakura-pink-mid-bl)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.7" fill="#ffe4ec"/>
-        </g>
-        </g>
-        <g transform="translate(142 122) scale(0.75)">
-          <g class="sakura__bloom" data-tone="light">
-          <path fill="url(#sakura-pink-light-bl)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-light-bl)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.5" fill="#fce4ec"/>
-        </g>
-        </g>
-        <g transform="translate(168 148) scale(0.7)">
-          <g class="sakura__bloom" data-tone="mid">
-          <path fill="url(#sakura-pink-mid-bl)" d="M0-10 C3-7 4-3 3 1 C2 4 0 5 0 5 C0 5 -2 4 -3 1 C-4-3 -3-7 0-10Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M9-3 C8 1 5 4 1 4 C-1 4 -2 2 -2 2 C-2 2 -1 0 1-2 C5-5 8-6 9-3Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M6 8 C2 9 -1 7 -3 4 C-4 2 -3 0 -3 0 C-3 0 -1 0 1 2 C4 5 7 6 6 8Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M-6 8 C-7 6 -4 5 -1 2 C1 0 3 0 3 0 C3 0 4 2 3 4 C1 7 -2 9 -6 8Z"/>
-          <path fill="url(#sakura-pink-mid-bl)" d="M-9-3 C-8-6 -5-5 -1-2 C1 0 2 2 2 2 C2 2 1 4 -1 4 C-5 4 -8 1 -9-3Z"/>
-          <circle cx="0" cy="0" r="1.4" fill="#ffe4ec"/>
-        </g>
-        </g>
-      </g>
-    </svg>
-  </div>
+      </svg>
+    {% endfor %}
+  {% endfor %}
 </div>

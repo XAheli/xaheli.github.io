@@ -120,24 +120,16 @@ layout: default
       }, interval);
     });
 
-    // Sakura: hover a blossom → short fall + fade, then reappear on the branch
-    var blooms = document.querySelectorAll('.sakura__bloom');
-    if (!blooms.length) return;
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    blooms.forEach(function (bloom) {
-      bloom.addEventListener('mouseenter', function () {
-        if (bloom.classList.contains('is-falling')) return;
-        bloom.classList.add('is-falling');
-        var done = function () {
-          bloom.removeEventListener('animationend', done);
-          bloom.classList.remove('is-falling');
-          bloom.style.visibility = 'hidden';
-          window.setTimeout(function () {
-            bloom.style.visibility = '';
-          }, reduce ? 200 : 500);
-        };
-        bloom.addEventListener('animationend', done);
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    document.querySelectorAll('.sakura__bloom').forEach(function (bloom) {
+      bloom.addEventListener('pointerenter', function (event) {
+        if (!reducedMotion.matches && event.pointerType !== 'touch') bloom.classList.add('is-falling');
       });
+      function resetBloom() {
+        bloom.classList.remove('is-falling');
+      }
+      bloom.addEventListener('animationend', resetBloom);
+      bloom.addEventListener('animationcancel', resetBloom);
     });
   })();
 </script>

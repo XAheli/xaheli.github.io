@@ -96,172 +96,125 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-// Soft Japanese cherry blossom corner accents (homepage)
-// Fixed to the viewport corners — not the content column.
+// Keep the branches inside the gutters of the 930px homepage container.
 .sakura {
-  pointer-events: none;
   position: fixed;
   inset: 0;
-  z-index: 1;
+  pointer-events: none;
   overflow: hidden;
+  z-index: 0;
 }
 
 .sakura__corner {
-  position: fixed;
-  width: 220px;
-  height: 200px;
-  opacity: 0.72;
-  pointer-events: none;
-}
-
-.sakura__corner--tr {
-  top: 52px; // below sticky nav
-  right: -8px;
-}
-
-.sakura__corner--bl {
-  left: -8px;
-  bottom: -4px;
-}
-
-.sakura__branch {
-  display: block;
-  width: 100%;
-  height: 100%;
+  position: absolute;
+  width: min(360px, 50vw - 460px, 57vh);
+  opacity: 0.78;
   overflow: visible;
 }
 
-.sakura__wood {
-  fill: #b7a99a; // light grey-brown branch
-  opacity: 0.78;
+html[data-theme="dark"] .sakura__corner {
+  opacity: 0.56;
 }
 
-.sakura__wood--thin {
-  opacity: 0.62;
+.sakura__corner--tr {
+  top: 56px;
+  right: 0;
 }
 
-html[data-theme="dark"] .sakura__wood {
-  fill: #9a8b7c;
+.sakura__corner--bl {
+  bottom: 0;
+  left: 0;
+  transform: rotate(180deg);
+  --fall: -9px, -32px;
 }
 
-.sakura__sway {
-  transform-box: fill-box;
-  transform-origin: 96% 6%;
-  animation: sakura-branch-sway 7.5s ease-in-out infinite;
+.sakura__size-2 {
+  display: none;
 }
 
-.sakura__sway--bl {
-  transform-origin: 4% 94%;
-  animation-name: sakura-branch-sway-bl;
-  animation-duration: 8.2s;
-}
-
-.sakura__bloom {
-  cursor: default;
-  pointer-events: auto;
-  opacity: 0.9;
-  transform-box: fill-box;
-  transform-origin: center;
-  will-change: transform, opacity;
-}
-
-.sakura__bloom[data-tone="light"] {
-  opacity: 0.82;
-}
-
-.sakura__bloom[data-tone="mid"] {
-  opacity: 0.9;
-}
-
-.sakura__bloom:hover {
-  filter: brightness(1.06);
-}
-
-.sakura__bloom.is-falling {
-  animation: sakura-bloom-fall 1.25s ease-in forwards;
-  pointer-events: none;
-}
-
-.sakura__corner--bl .sakura__bloom.is-falling {
-  animation-name: sakura-bloom-fall-bl;
-}
-
-@keyframes sakura-branch-sway {
-  0%,
-  100% {
-    transform: rotate(0deg);
+@media (max-width: 1160px), (max-height: 360px) {
+  .post--about {
+    padding-inline: max(0px, min(8vw, 47px) - 15px);
   }
-  50% {
-    transform: rotate(1.6deg);
+  .sakura__size-1 {
+    display: none;
   }
-}
-
-@keyframes sakura-branch-sway-bl {
-  0%,
-  100% {
-    transform: rotate(0deg);
+  .sakura__size-2 {
+    display: block;
+    width: min(7.5vw, 44px, 20vh);
+    --fall: 1px, 22px;
   }
-  50% {
-    transform: rotate(-1.5deg);
-  }
-}
-
-// Short fall + fade — gone before reaching mid-page / face photos
-@keyframes sakura-bloom-fall {
-  0% {
-    opacity: 0.9;
-    transform: translate(0, 0) rotate(0deg) scale(1);
-  }
-  65% {
-    opacity: 0.25;
-  }
-  100% {
-    opacity: 0;
-    transform: translate(12px, 42px) rotate(40deg) scale(0.82);
-  }
-}
-
-@keyframes sakura-bloom-fall-bl {
-  0% {
-    opacity: 0.9;
-    transform: translate(0, 0) rotate(0deg) scale(1);
-  }
-  65% {
-    opacity: 0.25;
-  }
-  100% {
-    opacity: 0;
-    transform: translate(-10px, -36px) rotate(-36deg) scale(0.82);
-  }
-}
-
-@media (max-width: 575.98px) {
-  .sakura__corner {
-    width: 150px;
-    height: 136px;
-    opacity: 0.58;
-  }
-
-  .sakura__corner--tr {
-    top: 48px;
-    right: -16px;
-  }
-
   .sakura__corner--bl {
-    left: -16px;
-    bottom: -8px;
+    --fall: -1px, -22px;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .sakura__sway,
-  .sakura__sway--bl,
-  .sakura__bloom.is-falling {
-    animation: none !important;
+@media (prefers-reduced-motion: no-preference) {
+  .sakura__sway {
+    transform-origin: 100% 0;
+    animation: sakura-breeze 8s ease-in-out infinite;
   }
+  .sakura__corner--bl .sakura__sway {
+    animation-duration: 9.5s;
+    animation-delay: -3s;
+  }
+  .sakura__size-2 .sakura__sway {
+    animation-name: sakura-sprig;
+  }
+  .sakura__bloom {
+    pointer-events: visiblePainted;
+  }
+  .sakura__drop {
+    pointer-events: none;
+  }
+  .sakura__bloom.is-falling .sakura__drop {
+    animation: sakura-fall 2.2s ease-in-out;
+  }
+}
 
-  .sakura__bloom.is-falling {
+@keyframes sakura-breeze {
+  0%,
+  100% {
+    transform: rotate(-2.8deg);
+  }
+  37% {
+    transform: rotate(3deg);
+  }
+  57% {
+    transform: rotate(0.4deg);
+  }
+  70% {
+    transform: rotate(1.3deg);
+  }
+}
+
+@keyframes sakura-sprig {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  48% {
+    transform: rotate(2.5deg);
+  }
+}
+
+@keyframes sakura-fall {
+  20% {
+    transform: translate(-3px, 0) rotate(-14deg);
+    opacity: 0.84;
+  }
+  52% {
+    transform: translate(var(--fall, 9px, 32px)) rotate(38deg);
     opacity: 0;
+  }
+  53%,
+  76% {
+    transform: scale(0.65);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
   }
 }
 
