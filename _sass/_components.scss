@@ -113,7 +113,7 @@ ul.task-list input[type="checkbox"] {
 }
 
 html[data-theme="dark"] .sakura__corner {
-  opacity: 0.56;
+  opacity: 0.72;
 }
 
 .sakura__corner--tr {
@@ -125,6 +125,7 @@ html[data-theme="dark"] .sakura__corner {
   bottom: 0;
   left: 0;
   transform: rotate(180deg);
+  --drift: 3px, -5px;
   --fall: -9px, -32px;
 }
 
@@ -149,6 +150,11 @@ html[data-theme="dark"] .sakura__corner {
   }
 }
 
+.sakura__drop {
+  pointer-events: none;
+  opacity: 0;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .sakura__sway {
     transform-origin: 100% 0;
@@ -164,11 +170,9 @@ html[data-theme="dark"] .sakura__corner {
   .sakura__bloom {
     pointer-events: visiblePainted;
   }
-  .sakura__drop {
-    pointer-events: none;
-  }
+
   .sakura__bloom.is-falling .sakura__drop {
-    animation: sakura-fall 2.2s ease-in-out;
+    animation: sakura-fall 1.4s ease-in-out;
   }
 }
 
@@ -199,22 +203,17 @@ html[data-theme="dark"] .sakura__corner {
 }
 
 @keyframes sakura-fall {
-  20% {
-    transform: translate(-3px, 0) rotate(-14deg);
-    opacity: 0.84;
-  }
-  52% {
-    transform: translate(var(--fall, 9px, 32px)) rotate(38deg);
+  0% {
     opacity: 0;
+    transform: scale(0.45);
   }
-  53%,
-  76% {
-    transform: scale(0.65);
-    opacity: 0;
+  25% {
+    opacity: 1;
+    transform: translate(var(--drift, -3px, 5px)) rotate(-28deg);
   }
   100% {
-    transform: scale(1);
-    opacity: 1;
+    opacity: 0;
+    transform: translate(var(--fall, 9px, 32px)) rotate(68deg);
   }
 }
 
