@@ -1,7 +1,10 @@
 ---
 layout: default
 ---
-<div class="post">
+<div class="post post--about">
+  {% if page.permalink == '/' or page.url == '/' %}
+    {% include sakura.liquid %}
+  {% endif %}
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
@@ -115,6 +118,27 @@ layout: default
         i = (i + 1) % slides.length;
         slides[i].classList.add('is-active');
       }, interval);
+    });
+
+    // Sakura: hover a petal → short fall + fade, then reappear swaying
+    var petals = document.querySelectorAll('.sakura__petal');
+    if (!petals.length) return;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    petals.forEach(function (petal) {
+      petal.addEventListener('mouseenter', function () {
+        if (petal.classList.contains('is-falling')) return;
+        petal.classList.add('is-falling');
+        var done = function () {
+          petal.removeEventListener('animationend', done);
+          petal.classList.remove('is-falling');
+          // brief hide so respawn isn't abrupt
+          petal.style.visibility = 'hidden';
+          window.setTimeout(function () {
+            petal.style.visibility = '';
+          }, reduce ? 200 : 450);
+        };
+        petal.addEventListener('animationend', done);
+      });
     });
   })();
 </script>
