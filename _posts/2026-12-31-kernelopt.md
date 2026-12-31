@@ -24,6 +24,15 @@ _styles: |
   #markdown-content details p { margin: .8rem 0 0; }
   #markdown-content pre { line-height: 1.55; }
   #markdown-content p, #markdown-content li { overflow-wrap: anywhere; }
+  .ko-team-line { position: relative; }
+  .ko-sidenote-ref { font-size: .85em; line-height: 0; margin-left: .08em; vertical-align: super; }
+  .ko-sidenote-ref a, .ko-sidenote > div > a:first-child { font-weight: 700; text-decoration: none; }
+  .ko-sidenote { color: var(--global-text-color-light); font: .82rem/1.52 system-ui, sans-serif; }
+  .ko-sidenote > div { border-left: 2px solid var(--global-divider-color); padding-left: .72rem; }
+  .ko-sidenote a { text-underline-offset: .15em; }
+  @media (min-width: 1200px) {
+    .ko-sidenote { position: absolute; top: 0; left: calc(100% + 1.5rem); width: min(14rem, calc((100vw - 47rem) / 2 - 2rem)); }
+  }
   .ko-tile { margin: 1.5rem 0; color: #102737; background: #f1f7f8; padding: 1.2rem; border-radius: .8rem; }
   .ko-tile label { font-weight: 700; margin-right: .5rem; }
   .ko-tile select { color: #075e53; background: white; border: 1px solid #168375; border-radius: .35rem; padding: .2rem .5rem; }
@@ -42,16 +51,25 @@ _styles: |
     #markdown-content td, #markdown-content th { padding: .45rem .2rem; }
     #markdown-content pre { font-size: .78rem; }
   }
+  @media (max-width: 1199px) {
+    .ko-sidenote { margin: 1rem 0 1.5rem; }
+  }
 ---
 
 Once `torch.compile` has chosen which operations to fuse and how to run
 them on the GPU, where do you look for the next speedup?
 
+<div class="ko-team-line" markdown="1">
+
 During my internship with the PyTorch Engineering team at Red Hat, we
 built [KernelOPT](https://github.com/TorchedHat/KernelOPT) to explore that
-question. It reads the GPU code PyTorch generates, uses profiles to guide
+question.<sup class="ko-sidenote-ref"><a id="ko-team-note-ref" href="#ko-team-note" aria-label="Read the KernelOPT team note">\*</a></sup> It reads the GPU code PyTorch generates, uses profiles to guide
 a language model through a series of Triton edits, and puts the selected
 code back into the model for a final benchmark.
+
+<aside class="ko-sidenote" id="ko-team-note"><div><a href="#ko-team-note-ref" aria-label="Back to the KernelOPT team note">*</a> Built with <a href="https://www.linkedin.com/in/sanskarkumar-prasad/">Sanskarkumar Prasad</a>, <a href="https://www.linkedin.com/in/arinsamn/">Arindam Samanta</a>, and <a href="https://www.linkedin.com/in/subha-chakraborty-0b9118216/">Subha Chakraborty</a> during our Red Hat PyTorch Engineering internships, with mentorship from <a href="https://www.linkedin.com/in/goyalvishal316/">Vishal Goyal</a> and <a href="https://www.linkedin.com/in/rohit-singh-rathaur/">Rohit Singh Rathaur</a>. We also benefited from project direction and technical guidance from <a href="https://www.linkedin.com/in/joseph-groenenboom/">Joseph Groenenboom</a> and <a href="https://www.linkedin.com/in/razaaliraza/">Ali Raza</a>.</div></aside>
+
+</div>
 
 Our paper, [KernelOPT: Dispatch-Aware Agentic Search for GPU Kernel Optimization](https://arxiv.org/html/2609.30059v3),
 describes how we use the compiler’s choice of kernels to guide the search.
