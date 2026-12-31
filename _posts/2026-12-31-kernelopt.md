@@ -5,6 +5,7 @@ description: "Follow a PyTorch linear layer from the Inductor trace through five
 date: 2026-12-31
 categories: systems
 tags: [pytorch, pytorch-inductor, triton, cuda, gpu-kernels, compiler-optimization, performance-engineering, llm-agents, kernelbench]
+giscus_comments: true
 related_posts: false
 _styles: |
   .post-header { max-width: 47rem; margin-inline: auto; }
