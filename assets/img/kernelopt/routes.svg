@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 532" font-family="system-ui, sans-serif" role="img">
+<title>From a PyTorch module to the model benchmark</title>
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526675"/></marker></defs>
+<rect x="0" y="0" width="600" height="532" fill="#f5f8f9" rx="15" />
+<rect x="67" y="20" width="466" height="76" fill="#102737" rx="8" />
+<text x="300" y="50" font-size="21" text-anchor="middle" fill="white" font-weight="700">Trace the PyTorch module with Inductor</text>
+<text x="300" y="78" font-size="18" text-anchor="middle" fill="white" font-weight="500">Group generated kernels and external calls</text>
+<path d="M300 96v24" fill="none" stroke="#526675" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="69" y="123" width="462" height="46" fill="#ddeaf9" rx="8" />
+<text x="300" y="153" font-size="21" text-anchor="middle" fill="#102737" font-weight="700">Synthesize and compare with eager</text>
+<path d="M300 169v19H155v6M155 219v12" fill="none" stroke="#526675" stroke-width="2.3" marker-end="url(#arr)"/>
+<path d="M300 188H445v6M445 219v12" fill="none" stroke="#526675" stroke-width="2.3" marker-end="url(#arr)"/>
+<text x="155" y="212" font-size="18" text-anchor="middle" fill="#006856" font-weight="700">At least one passes</text>
+<text x="445" y="212" font-size="18" text-anchor="middle" fill="#2d5480" font-weight="700">None pass</text>
+<rect x="18" y="235" width="274" height="76" fill="#d5f4e8" rx="8" />
+<text x="155" y="265" font-size="21" text-anchor="middle" fill="#006856" font-weight="700">Search valid programs</text>
+<text x="155" y="293" font-size="18" text-anchor="middle" fill="#006856" font-weight="500">L2-070</text>
+<rect x="308" y="235" width="274" height="76" fill="#ddeaf9" rx="8" />
+<text x="445" y="265" font-size="21" text-anchor="middle" fill="#2d5480" font-weight="700">Extract Triton bodies</text>
+<text x="445" y="293" font-size="18" text-anchor="middle" fill="#2d5480" font-weight="500">L2-034  ·  L3-047</text>
+<path d="M155 311v21" fill="none" stroke="#526675" stroke-width="2.3" marker-end="url(#arr)"/>
+<path d="M445 311v21" fill="none" stroke="#526675" stroke-width="2.3" marker-end="url(#arr)"/>
+<rect x="18" y="336" width="274" height="76" fill="#d5f4e8" rx="8" />
+<text x="155" y="366" font-size="21" text-anchor="middle" fill="#006856" font-weight="700">Assemble</text>
+<text x="155" y="394" font-size="18" text-anchor="middle" fill="#006856" font-weight="500">Use selected sources</text>
+<rect x="308" y="336" width="274" height="76" fill="#ddeaf9" rx="8" />
+<text x="445" y="366" font-size="21" text-anchor="middle" fill="#2d5480" font-weight="700">Test each swap</text>
+<text x="445" y="394" font-size="18" text-anchor="middle" fill="#2d5480" font-weight="500">Retry failed replacements</text>
+<path d="M155 412v17H300v20" fill="none" stroke="#526675" stroke-width="2.3" marker-end="url(#arr)"/>
+<path d="M445 412v17H300" fill="none" stroke="#526675" stroke-width="2.3" />
+<rect x="50" y="454" width="500" height="46" fill="#102737" rx="8" />
+<text x="300" y="484" font-size="21" text-anchor="middle" fill="white" font-weight="700">Verify, then time the assembled model</text>
+<text x="300" y="522" font-size="17" text-anchor="middle" fill="#526675" font-weight="500">Eager   /   torch.compile   /   KernelOPT</text>
+</svg>
