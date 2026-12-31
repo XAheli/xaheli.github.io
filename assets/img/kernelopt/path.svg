@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 341" font-family="system-ui,sans-serif" role="img">
+<title>Duration of the launches along the recorded path to 5B</title>
+<defs><linearGradient id="fill" x2="0" y2="1"><stop stop-color="#059280" stop-opacity=".25"/><stop offset="1" stop-color="#059280" stop-opacity=".02"/></linearGradient></defs>
+<rect width="620" height="341" rx="14" fill="#f4f8fa"/>
+<text x="23" y="32" font-size="19" font-weight="600" fill="#173444">Nsight Compute duration in milliseconds</text>
+<path d="M43 241h551" stroke="#cadde4" stroke-dasharray="3 4"/><text x="19" y="247" font-size="17" fill="#476477">2</text>
+<path d="M43 181h551" stroke="#cadde4" stroke-dasharray="3 4"/><text x="19" y="187" font-size="17" fill="#476477">4</text>
+<path d="M43 121h551" stroke="#cadde4" stroke-dasharray="3 4"/><text x="19" y="127" font-size="17" fill="#476477">6</text>
+<path d="M43 61h551" stroke="#cadde4" stroke-dasharray="3 4"/><text x="19" y="67" font-size="17" fill="#476477">8</text>
+<path d="M60 61L161 62.79999999999998L262 179.5L363 183.1L464 184L565 217.6V254H60Z" fill="url(#fill)"/>
+<path d="M60 61L161 62.79999999999998L262 179.5L363 183.1L464 184L565 217.6" stroke-width="3.5" stroke="#087b6e" fill="none"/>
+<g text-anchor="middle" font-size="18"><circle cx="60" cy="61" r="6.5" fill="#087b6e" stroke="white" stroke-width="2"/>
+<text x="60" y="90" font-weight="700" fill="#05574f">8.00</text>
+<text x="60" y="277" fill="#11283b" font-weight="700">Start</text>
+<text x="60" y="305" fill="#34596b" font-size="16">Fused</text>
+<text x="60" y="324" fill="#34596b" font-size="16">kernel</text></g>
+<g text-anchor="middle" font-size="18"><circle cx="161" cy="62.79999999999998" r="6.5" fill="#087b6e" stroke="white" stroke-width="2"/>
+<text x="161" y="91.79999999999998" font-weight="700" fill="#05574f">7.94</text>
+<text x="161" y="277" fill="#11283b" font-weight="700">1C</text>
+<text x="161" y="305" fill="#34596b" font-size="16">Cache</text>
+<text x="161" y="324" fill="#34596b" font-size="16">hints</text></g>
+<g text-anchor="middle" font-size="18"><circle cx="262" cy="179.5" r="6.5" fill="#087b6e" stroke="white" stroke-width="2"/>
+<text x="275" y="162" font-weight="700" fill="#05574f">4.05</text>
+<text x="262" y="277" fill="#11283b" font-weight="700">2A</text>
+<text x="262" y="305" fill="#34596b" font-size="16">Dot</text>
+<text x="262" y="324" fill="#34596b" font-size="16">precision</text></g>
+<g text-anchor="middle" font-size="18"><circle cx="363" cy="183.1" r="6.5" fill="#087b6e" stroke="white" stroke-width="2"/>
+<text x="363" y="167.1" font-weight="700" fill="#05574f">3.93</text>
+<text x="363" y="277" fill="#11283b" font-weight="700">3A</text>
+<text x="363" y="305" fill="#34596b" font-size="16">Wave</text>
+<text x="363" y="324" fill="#34596b" font-size="16">size</text></g>
+<g text-anchor="middle" font-size="18"><circle cx="464" cy="184" r="6.5" fill="#087b6e" stroke="white" stroke-width="2"/>
+<text x="464" y="168" font-weight="700" fill="#05574f">3.90</text>
+<text x="464" y="277" fill="#11283b" font-weight="700">4C</text>
+<text x="464" y="305" fill="#34596b" font-size="16">Spill</text>
+<text x="464" y="324" fill="#34596b" font-size="16">reduction</text></g>
+<g text-anchor="middle" font-size="18"><circle cx="565" cy="217.6" r="6.5" fill="#087b6e" stroke="white" stroke-width="2"/>
+<text x="565" y="201.6" font-weight="700" fill="#05574f">2.78</text>
+<text x="565" y="277" fill="#11283b" font-weight="700">5B</text>
+<text x="565" y="305" fill="#34596b" font-size="16">Output</text>
+<text x="565" y="324" fill="#34596b" font-size="16">tile</text></g>
+<path d="M217 142L250 89H270" stroke="#9d4b2e" fill="none" stroke-width="1.7"/>
+<text x="277" y="84" font-size="18" fill="#8f452a" font-weight="650">2A requests tf32x3</text>
+<text x="277" y="108" font-size="17" fill="#34596b">Later edits keep it through 5B.</text>
+</svg>

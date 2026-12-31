@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644 342" font-family="system-ui,sans-serif" role="img">
+<title>Two ways to compute the sigmoid residual</title>
+<defs>
+ <linearGradient id="paper" x2="1" y2=".6"><stop stop-color="#0e2034"/><stop offset="1" stop-color="#132f42"/></linearGradient>
+ <marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#9dbccc"/></marker>
+</defs>
+<rect rx="16" width="644" height="342" fill="url(#paper)"/>
+<g fill="#f7ffff" font-size="21" font-weight="650">
+<text x="22" y="35">Separate launches</text><text x="22" y="203">One fused launch</text></g>
+<path d="M22 165H622" stroke="#426175"/>
+<g font-size="18" text-anchor="middle" fill="#e5eef5">
+<rect x="22" y="59" width="125" height="62" fill="#264661" rx="8"/>
+<text x="84" y="85">Matrix</text><text x="84" y="107">multiply + b</text>
+<g transform="translate(212 63)"><rect x="0" y="0" width="12" height="12" rx="2" fill="#a36849"/><rect x="0" y="14" width="12" height="12" rx="2" fill="#a36849"/><rect x="0" y="28" width="12" height="12" rx="2" fill="#a36849"/><rect x="0" y="42" width="12" height="12" rx="2" fill="#a36849"/>
+<rect x="14" y="0" width="12" height="12" rx="2" fill="#a36849"/><rect x="14" y="14" width="12" height="12" rx="2" fill="#a36849"/><rect x="14" y="28" width="12" height="12" rx="2" fill="#a36849"/><rect x="14" y="42" width="12" height="12" rx="2" fill="#a36849"/>
+<rect x="28" y="0" width="12" height="12" rx="2" fill="#a36849"/><rect x="28" y="14" width="12" height="12" rx="2" fill="#a36849"/><rect x="28" y="28" width="12" height="12" rx="2" fill="#a36849"/><rect x="28" y="42" width="12" height="12" rx="2" fill="#a36849"/>
+<rect x="42" y="0" width="12" height="12" rx="2" fill="#a36849"/><rect x="42" y="14" width="12" height="12" rx="2" fill="#ffca82"/><rect x="42" y="28" width="12" height="12" rx="2" fill="#a36849"/><rect x="42" y="42" width="12" height="12" rx="2" fill="#a36849"/>
+<rect x="56" y="0" width="12" height="12" rx="2" fill="#a36849"/><rect x="56" y="14" width="12" height="12" rx="2" fill="#a36849"/><rect x="56" y="28" width="12" height="12" rx="2" fill="#a36849"/><rect x="56" y="42" width="12" height="12" rx="2" fill="#a36849"/>
+<rect x="70" y="0" width="12" height="12" rx="2" fill="#a36849"/><rect x="70" y="14" width="12" height="12" rx="2" fill="#a36849"/><rect x="70" y="28" width="12" height="12" rx="2" fill="#a36849"/><rect x="70" y="42" width="12" height="12" rx="2" fill="#a36849"/></g>
+<text x="253" y="147" fill="#ffca82" font-weight="600">32 MiB of z</text>
+<rect x="359" y="59" width="127" height="62" fill="#264661" rx="8"/>
+<text x="422" y="85">Sigmoid</text><text x="422" y="107">scale + add</text>
+<g transform="translate(536 63)"><rect x="0" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="0" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="0" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="0" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="14" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="14" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="14" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="14" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="28" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="28" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="28" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="28" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="42" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="42" y="14" width="12" height="12" rx="2" fill="#82ffd6"/><rect x="42" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="42" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="56" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="56" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="56" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="56" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="70" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="70" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="70" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="70" y="42" width="12" height="12" rx="2" fill="#28766f"/></g>
+<text x="577" y="147">Output</text>
+<path d="M150 90H204" stroke="#9dbccc" stroke-width="2.5" marker-end="url(#tip)"/>
+<path d="M300 90H352" stroke="#9dbccc" stroke-width="2.5" marker-end="url(#tip)"/>
+<path d="M490 90H529" stroke="#9dbccc" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="22" y="222" width="464" height="92" fill="#0c2633" stroke="#4cb7a4" stroke-width="1.6" rx="10"/>
+<text x="95" y="262">Matrix</text><text x="95" y="284">multiply + b</text>
+<rect x="203" y="248" width="40" height="40" rx="5" fill="#ffca82"/>
+<text x="223" y="276" fill="#172839" font-size="22" font-weight="700">z</text>
+<text x="355" y="254">2 × sigmoid</text>
+<circle cx="453" cy="268" r="17" fill="#326364"/><text x="453" y="275" font-size="25">+</text>
+<path d="M166 268H198" fill="none" stroke="#9dbccc" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M245 262L268 248H295" fill="none" stroke="#9dbccc" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M414 248L435 260" fill="none" stroke="#9dbccc" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M245 274L270 294H393L435 276" fill="none" stroke="#9dbccc" stroke-width="2.4" marker-end="url(#tip)"/>
+<path d="M488 268H529" fill="none" stroke="#9dbccc" stroke-width="2.4" marker-end="url(#tip)"/>
+<g transform="translate(536 241)"><rect x="0" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="0" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="0" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="0" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="14" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="14" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="14" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="14" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="28" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="28" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="28" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="28" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="42" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="42" y="14" width="12" height="12" rx="2" fill="#82ffd6"/><rect x="42" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="42" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="56" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="56" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="56" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="56" y="42" width="12" height="12" rx="2" fill="#28766f"/>
+<rect x="70" y="0" width="12" height="12" rx="2" fill="#28766f"/><rect x="70" y="14" width="12" height="12" rx="2" fill="#28766f"/><rect x="70" y="28" width="12" height="12" rx="2" fill="#28766f"/><rect x="70" y="42" width="12" height="12" rx="2" fill="#28766f"/></g>
+<text x="577" y="324">Output</text>
+<text x="222" y="240" fill="#ffca82" font-size="16">one tile</text>
+</g></svg>

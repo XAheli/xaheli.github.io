@@ -51,7 +51,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/films/";
               },
-            },{id: "post-ek-chhupi-hui-kasak",
+            },{id: "post-inside-kernelopt-how-we-optimize-pytorch-models-with-triton",
+        
+          title: "Inside KernelOPT: How We Optimize PyTorch Models with Triton",
+        
+        description: "Follow a PyTorch linear layer from the Inductor trace through five rounds of GPU profiling and Triton search, then see where the gains held up across 250 KernelBench problems.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/kernelopt/";
+          
+        },
+      },{id: "post-ek-chhupi-hui-kasak",
         
           title: "Ek Chhupi Hui Kasak",
         

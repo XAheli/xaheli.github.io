@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" font-family="system-ui, sans-serif" role="img">
+<title>L2-070, round five. Shorter times win.</title>
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526675"/></marker></defs>
+<rect x="0" y="0" width="600" height="350" fill="#f5f8f9" rx="15" />
+<text x="138" y="42" font-size="22" text-anchor="middle" fill="#102737" font-weight="700">NCU · ms</text>
+<text x="425" y="42" font-size="22" text-anchor="middle" fill="#102737" font-weight="700">Standalone · ms</text>
+<text x="26" y="86" font-size="21" text-anchor="middle" fill="#102737" font-weight="700">A</text>
+<rect x="54" y="69" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="54" y="69" width="158.76" height="20" fill="#2d5480" rx="3" />
+<text x="291" y="86" font-size="20" text-anchor="end" fill="#102737" font-weight="500">3.920</text>
+<rect x="330" y="69" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="330" y="69" width="75.1275" height="20" fill="#2d5480" rx="3" />
+<text x="567" y="86" font-size="20" text-anchor="end" fill="#102737" font-weight="500">1.855</text>
+<text x="26" y="136" font-size="21" text-anchor="middle" fill="#102737" font-weight="700">B</text>
+<rect x="54" y="119" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="54" y="119" width="112.58999999999999" height="20" fill="#006856" rx="3" />
+<text x="291" y="136" font-size="20" text-anchor="end" fill="#006856" font-weight="750">2.780</text>
+<rect x="330" y="119" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="330" y="119" width="76.30199999999999" height="20" fill="#2d5480" rx="3" />
+<text x="567" y="136" font-size="20" text-anchor="end" fill="#102737" font-weight="500">1.884</text>
+<text x="26" y="186" font-size="21" text-anchor="middle" fill="#102737" font-weight="700">C</text>
+<text x="54" y="186" font-size="19" text-anchor="start" fill="#9c4426" font-weight="600">Assertion failed</text>
+<text x="330" y="186" font-size="19" text-anchor="start" fill="#9c4426" font-weight="600">No timing</text>
+<text x="26" y="236" font-size="21" text-anchor="middle" fill="#102737" font-weight="700">D</text>
+<rect x="54" y="219" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="54" y="219" width="112.995" height="20" fill="#2d5480" rx="3" />
+<text x="291" y="236" font-size="20" text-anchor="end" fill="#102737" font-weight="500">2.790</text>
+<rect x="330" y="219" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="330" y="219" width="72.09" height="20" fill="#006856" rx="3" />
+<text x="567" y="236" font-size="20" text-anchor="end" fill="#006856" font-weight="750">1.780</text>
+<text x="26" y="286" font-size="21" text-anchor="middle" fill="#102737" font-weight="700">E</text>
+<rect x="54" y="269" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="54" y="269" width="157.95" height="20" fill="#2d5480" rx="3" />
+<text x="291" y="286" font-size="20" text-anchor="end" fill="#102737" font-weight="500">3.900</text>
+<rect x="330" y="269" width="162" height="20" fill="#d2dfe4" rx="3" />
+<rect x="330" y="269" width="78.16499999999999" height="20" fill="#2d5480" rx="3" />
+<text x="567" y="286" font-size="20" text-anchor="end" fill="#102737" font-weight="500">1.930</text>
+<text x="300" y="330" font-size="18" text-anchor="middle" fill="#526675" font-weight="500">Green marks the lowest time in each column.</text>
+</svg>
