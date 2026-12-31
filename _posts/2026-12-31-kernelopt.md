@@ -3,9 +3,8 @@ layout: post
 title: "Inside KernelOPT: How We Optimize PyTorch Models with Triton"
 description: "Follow a PyTorch linear layer from the Inductor trace through five rounds of GPU profiling and Triton search, then see where the gains held up across 250 KernelBench problems."
 date: 2026-12-31
-author: Aheli Poddar
 categories: systems
-tags: [pytorch, triton, gpu]
+tags: [pytorch, pytorch-inductor, triton, cuda, gpu-kernels, compiler-optimization, performance-engineering, llm-agents, kernelbench]
 related_posts: false
 _styles: |
   .post-header { max-width: 47rem; margin-inline: auto; }
